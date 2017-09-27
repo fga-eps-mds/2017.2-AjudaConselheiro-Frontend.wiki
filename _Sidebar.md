@@ -1,6 +1,6 @@
 ### Release 01
 
-* [Apresentação R01]()
+* [Apresentação R01](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Apresenta%C3%A7%C3%A3o)
 * [Postmortem](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Postmortem)
 
 ## Gestão de Portfólios e Projetos
