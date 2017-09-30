@@ -1,3 +1,9 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+29/09/2017|0.1|Criação do documento|Iolane Andrade|
+29/09/2017|0.2|resumo e resultados |Iolane Andrade|
+
+
 ## 1. Resumo
 O projeto Ajuda Conselheiro foi modelado e implementado durante a Release 1, tendo seu início no dia 07/08/2017 e término dia 29/09/2017, onde houve a contribuição de 7 membros da disciplinas de Métodos de Desenvolvimento de Software (MDS) e 5 alunos de Gestão de Portfólios e Projetos de Software (GPP).
 
