@@ -9,7 +9,7 @@ O projeto Ajuda Conselheiro foi modelado e implementado durante a Release 1, ten
 
 ## 2. Resultados
 ### 2.1 Escopo
-As funcionalidades planejadas para esta release 1 foram, Cadastro Conselheiro/Presidente, Realização Checklist, Realização Agendamento, sendo que as funcionalidades estão 70% concluídas. 
+As funcionalidades planejadas para esta release 1 foram, Cadastro Conselheiro/Presidente, Realização Agendamento e  Realização Checklist sendo que as funcionalidades as duas primeiras concluídas e a terceira 75% concluída.
  
 ### 2.2 Tempo
 As atividades planejadas foram concluídas, tendo atrasos nas iterações 1 e 3. O tempo planejado foi de 1177:10 e o tempo real foi de 876:20.
