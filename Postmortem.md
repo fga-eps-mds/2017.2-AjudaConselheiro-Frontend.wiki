@@ -3,6 +3,9 @@ Data|Versão|Descrição|Autor
 27/09/2017|0.1|Criação do documento|Stefania Bezerra|
 29/09/2017|0.2|pontos positivos, negativos e a melhorar|Iolane Andrade|
 
+## Introdução
+Esta seção tem o como objetivo explicitar alguns pontos positivos, negativos e a serem melhorados em relação a release 1 do projeto Ajuda Conselheiro.
+
 ## Pontos positivos
 * Comprometimento da equipe;
 * Comunicação forte entre GPP e MDS;
