@@ -1,12 +1,12 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/09/2017|0.1|Criação do documento|Stefania Bezerra|
-
+29/09/2017|0.2|pontos positivos, negativos e a melhorar|Iolane Andrade|
 
 ## Pontos positivos
-* Comprometimento;
-* Coaches presentes;
-* Comunicação forte entre GPP e MDS.
+* Comprometimento da equipe;
+* Comunicação forte entre GPP e MDS;
+* Coaches presentes.
 
 ## Pontos negativos
 * Falta de experiência com as tecnologias escolhidas;
@@ -14,6 +14,7 @@ Data|Versão|Descrição|Autor
 * Atrasos na entrega dos casos de uso;
 * Atraso no treinamento de testes;
 * Atraso no relatório de testes.
+* Falta da integração com a Nuvem Cívica;
 
 ## O que pode ser melhorado?
 * Participação de GPP em código;
