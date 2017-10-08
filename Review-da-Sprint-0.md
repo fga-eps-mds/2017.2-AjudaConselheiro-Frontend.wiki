@@ -94,3 +94,13 @@ Importante notar também que os papéis não tinham sido definidos até quarta-f
 Com todos estes problemas, era previsível que as estórias não poderiam ser concluídas no tempo estabelecido, fazendo com que o burndown fosse um desastre.
 
 ![](https://i.imgur.com/PdhUEmJ.png)
+
+## Velocity
+
+Foram fechado 1 de 60 pontos na Sprint 0.
+
+![Velocity](https://i.imgur.com/X186glz.png)
+
+## Quadro de presença (Daily Scrum)
+
+![](https://i.imgur.com/qDPLwtP.png)
