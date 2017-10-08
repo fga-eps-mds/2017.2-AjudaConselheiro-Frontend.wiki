@@ -104,3 +104,7 @@ Foram fechado 1 de 60 pontos na Sprint 0.
 ## Quadro de presença (Daily Scrum)
 
 ![](https://i.imgur.com/qDPLwtP.png)
+
+## Coleta de Métricas
+
+As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferramenta decidiu parar de funcionar (Não sabemos o motivo ainda). A equipe está buscando alternativas para contornar o problema.
