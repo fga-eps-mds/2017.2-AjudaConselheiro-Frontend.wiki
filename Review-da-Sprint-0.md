@@ -87,8 +87,10 @@ Outro problema com a Nuvem Cívica é acerca dos atributos dos elementos que lá
 
 Por fim, houve uma dificuldade dos membros em entender que as estórias não são dependentes uma das outras. A qualquer momento o desenvolvedor pode fazer requisições utilizando o swagger da nuvem cívica. Com isso poderia, por exemplo, cadastrar um usuário sem mesmo a funcionalidade estar pronta.
 
+Importante notar também que os papéis não tinham sido definidos até quarta-feira (04/10). O que significa que a culpa não é do Scrum Master, pois ele ainda não tinha sido definido, e sim do time.
+
 ## Burndown
 
 Com todos estes problemas, era previsível que as estórias não poderiam ser concluídas no tempo estabelecido, fazendo com que o burndown fosse um desastre.
 
-![](https://i.imgur.com/PdhUEmJ.png)
+![](https://i.imgur.com/PdhUEmJ.png)https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Review-da-Sprint-0
