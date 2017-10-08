@@ -93,4 +93,4 @@ Importante notar também que os papéis não tinham sido definidos até quarta-f
 
 Com todos estes problemas, era previsível que as estórias não poderiam ser concluídas no tempo estabelecido, fazendo com que o burndown fosse um desastre.
 
-![](https://i.imgur.com/PdhUEmJ.png)https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Review-da-Sprint-0
+![](https://i.imgur.com/PdhUEmJ.png)
