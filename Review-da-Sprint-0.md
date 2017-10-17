@@ -93,7 +93,7 @@ Importante notar também que os papéis não tinham sido definidos até quarta-f
 
 Com todos estes problemas, era previsível que as estórias não poderiam ser concluídas no tempo estabelecido, fazendo com que o burndown fosse um desastre.
 
-![](https://i.imgur.com/PdhUEmJ.png)
+![](https://i.imgur.com/SloKfZw.png)
 
 ## Velocity
 
@@ -107,4 +107,4 @@ Foram fechado 1 de 60 pontos na Sprint 0.
 
 ## Coleta de Métricas
 
-As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferramenta decidiu parar de funcionar (Não sabemos o motivo ainda). A equipe está buscando alternativas para contornar o problema.
+As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferramenta parou de funcionar para atualizações. A equipe está buscando alternativas para contornar o problema.
