@@ -108,3 +108,8 @@ Foram fechado 1 de 60 pontos na Sprint 0.
 ## Coleta de Métricas
 
 As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferramenta parou de funcionar para atualizações. A equipe está buscando alternativas para contornar o problema.
+
+### Quadro de conhecimento
+
+![Quadro de Conhecimento](https://i.imgur.com/5D762Jz.png)
+![Legenda Quadro de Conhecimentos](https://i.imgur.com/5S0s6G9.png)
