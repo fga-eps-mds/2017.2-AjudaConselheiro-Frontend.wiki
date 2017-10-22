@@ -6,17 +6,35 @@ Data|Versão|Descrição|Autor
 ## Sumário
 <a name="sumario"></a><a name="1."></a>
 1. [Sumário](#sumario)
-2. [Resumo](#resumo)
+2. [Reunião](#reuniao)
 3. [O que pode ser feito nessa sprint?](#to-do)
 4. [Sprint Backlog](#sprint-backlog)
 
 
-<a name="resumo"></a><a name="2."></a>
-## Resumo
-* **Sprint Goal:** O objetivo da sprint 3 é integrar as checklists à Nuvem Cívica, cadastrar agendamentos e cumprir as dívidas da sprint 2.
+<a name="reuniao"></a><a name="2."></a>
+## Reunião
+
+* **Data:** 21/10/2017
+
 * **Scrum Master (SM):** [Iolane Andrade](https://github.com/IolaneAndrade)
 * **Product Owner (PO):** [Stefânia Bezerra da Silva](https://github.com/stebezs)
 * **Pontos planejados:** 79 pontos, sendo 31 pontos de divida da sprint 2.
+* **Sprint Goal:** O objetivo da sprint 3 é integrar as checklists à Nuvem Cívica, cadastrar agendamentos e cumprir as dívidas da sprint 2.
+
+Membro|Presença
+-----|-------
+Amanda| :white_check_mark: 
+Caio| :white_check_mark: 
+Filipe| :white_check_mark: 
+Gabriel V.| :x: 
+Gabriel Z.| :white_check_mark: 
+Gustavo| :white_check_mark:  
+Iolane| :white_check_mark: 
+João| :white_check_mark: 
+Matheus| :white_check_mark: 
+Thiago Felix| :white_check_mark: 
+Thiago| :white_check_mark: 
+Stefania| :white_check_mark: 
 
 <a name="to-do"></a><a name="3."></a>
 ## O que pode ser feito nessa sprint?
