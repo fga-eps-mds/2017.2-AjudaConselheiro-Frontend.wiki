@@ -1,0 +1,26 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+22/10/2017|0.1|Criação do documento|[Iolane Andrade](https://github.com/IolaneAndrade) 
+
+# Sumário
+<a name="sumario"></a><a name="1."></a>
+1. [Sumário](#sumario)
+2. [Resumo](#resumo)
+3. [O que pode ser feito nessa sprint?](#to-do)
+4. [Quais estórias serão feitas?](#US)
+5. [Como o trabalho poderá ser feito?](#organization)
+
+<a name="resumo"></a><a name="2."></a>
+# Resumo
+* **Sprint Goal:** O objetivo da sprint 3 é integrar as checklists à Nuvem Cívica, cadastrar agendamentos e cumprir as dívidas da sprint 2.
+* **Scrum Master (SM):** [Iolane Andrade](https://github.com/IolaneAndrade)
+* **Product Owner (PO):** [Stefânia Bezerra da Silva](https://github.com/stebezs)
+* **Pontos planejados:** 79 pontos, sendo 31 pontos de divida da sprint 2.
+
+<a name="to-do"></a><a name="3."></a>
+# O que pode ser feito nessa sprint?
+A sprint 3 tem como seu maior objetivo a integração com a Nuvem Cívica das Checklists, o Cadastro de Agendamentos e cumprir as dívidas técnicas da sprint 2.
+O grande desafio da sprint 3 se encontra na modelagem dos dados do Ajuda Conselheiro para que se adequem ao [modelo de dados](https://github.com/AppCivicoPlataforma/AppCivico/blob/master/MetamodeloAPI.md) da [Nuvem Cívica](http://portal.tcu.gov.br/desafio-aplicativos-civicos/nuvem-civica/). A integração com a Nuvem Cívica foi apontado como risco no [Planejo de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Riscos) e tentará ser minimizado, a partir do quadro de conhecimento, com a presença de dois membros que apresentam uma boa experiência.
+Outro risco identificado identificado está relacionado à "pessoas", pois a sprint 3 está ocorrendo na Semana Universitária da Universidade de Brasília, onde não ocorrem aulas mas ocorrem oficinas e eventos optativos aos discentes, nessa época, muitos alunos optam por viajar, descansar ou mesmo participar das atividades propostas pelo evento. Nesta sprint temos 1 membro que optou por viajar e um membro que deseja se desligar do projeto(ainda não é oficial). 
+Para tentar evitar que as US não sejam entregues nas datas previstas devido aos possíveis desfalques no grupo e também para disseminar o conhecimento entre os membros, dois **Super Pareamentos** foram planejados para ocorrerem nos dias **24/11/2017 e 26/11/2017** na FGA de **14h às 18h**.
+
