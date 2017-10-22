@@ -48,7 +48,7 @@ Stefania| :white_check_mark:
 
 | **ID** | **Descrição** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ |    :---:      | ---------------- | :---: |
-|**US#XX**|  Eu, como conselheiro, desejo escolher uma escola para que eu possa associá-la com checklists. | 8 | Caio/Ziegler  | **Nova**
+|**US#XX**|  Eu, como conselheiro, desejo escolher uma escola para que eu possa associá-la com checklists. | 8 | Caio/Ziegler  | Nova
 |**US#XX**| Eu, como conselheiro, desejo salvar o atual estado do preenchimento da checklist para que eu possa continuar preenchendo posteriormente. | 20 | Filipe/Matheus | Nova
 |**US#XX**| Eu, como conselheiro, desejo adicionar uma imagem na checklist de cardápio.  | 13 | Iolane/Viana  | Divida S2
 |**US#XX**| Eu, como conselheiro, desejo criar uma conta no AjudaConselheiro para que eu possa ter acesso às ferramentas que o sistema me oferece. | 13 | Amanda/Stefania | Dívida S1/S2
