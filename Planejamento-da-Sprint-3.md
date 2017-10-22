@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 2. [Resumo](#resumo)
 3. [O que pode ser feito nessa sprint?](#to-do)
 4. [Sprint Backlog](#sprint-backlog)
-5. [Como o trabalho poderá ser feito?](#organization)
+
 
 <a name="resumo"></a><a name="2."></a>
 ## Resumo
