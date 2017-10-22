@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 1. [Sumário](#sumario)
 2. [Resumo](#resumo)
 3. [O que pode ser feito nessa sprint?](#to-do)
-4. [Quais estórias serão feitas?](#US)
+4. [Sprint Backlog](#Sprint Backlog)
 5. [Como o trabalho poderá ser feito?](#organization)
 
 <a name="resumo"></a><a name="2."></a>
@@ -24,6 +24,7 @@ Data|Versão|Descrição|Autor
     Outro risco identificado identificado está relacionado à "pessoas", pois a sprint 3 está ocorrendo na Semana Universitária da Universidade de Brasília, onde não ocorrem aulas mas ocorrem oficinas e eventos optativos aos discentes, nessa época, muitos alunos optam por viajar, descansar ou mesmo participar das atividades propostas pelo evento. Nesta sprint temos 1 membro que optou por viajar e um membro que deseja se desligar do projeto(ainda não é oficial). <br>
       Para tentar evitar que as US não sejam entregues nas datas previstas devido aos possíveis desfalques no grupo e também para disseminar o conhecimento entre os membros, dois <b>Super Pareamentos</b> foram planejados para ocorrerem nos dias <b>24/11/2017 e 26/11/2017</b> na FGA de <b>14h às 18h</b>.</p>
 
+<a name="Sprint Backlog"></a><a name="4."></a>
 ## Sprint Backlog
 
 | **ID** | **Descrição** | **Pontuação** | **Responsáveis** | Status|
@@ -32,5 +33,5 @@ Data|Versão|Descrição|Autor
 |**US#XX**| Eu, como conselheiro, desejo salvar o atual estado do preenchimento da checklist para que eu possa continuar preenchendo posteriormente. | 20 | Filipe/Matheus | **Nova**
 |**US#XX**| Eu, como conselheiro, desejo adicionar uma imagem na checklist de cardápio.  | 13 | Iolane/Viana  | **Divida S2**
 |**US#XX**| Eu, como conselheiro, desejo criar uma conta no AjudaConselheiro para que eu possa ter acesso às ferramentas que o sistema me oferece. | 13 | Amanda/Stefania | **Dívida S1**
-|**US#XX**| Eu, como conselheiro, desejo visualizar meus dados na sidebar para que eu tenha rápido acesso a eles. | 5 | Thiago Felix/ João | **Dívida - S2**
+|**US#XX**| Eu, como conselheiro, desejo visualizar meus dados na sidebar para que eu tenha rápido acesso a eles. | 5 | Thiago Felix/ João | **Dívida S2**
 |**US#XX**| Eu, como conselheiro, desejo cadastrar uma reunião de conselho, para que os outros membros do conselho possam ter conhecimento sobre os detalhes da reunião | 20 | Thiago/Gustavo  | **Nova**
