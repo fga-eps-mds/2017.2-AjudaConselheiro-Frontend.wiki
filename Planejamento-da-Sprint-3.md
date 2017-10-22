@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 1. [Sumário](#sumario)
 2. [Resumo](#resumo)
 3. [O que pode ser feito nessa sprint?](#to-do)
-4. [Sprint Backlog](#Sprint Backlog)
+4. [Sprint Backlog](#sprint-backlog)
 5. [Como o trabalho poderá ser feito?](#organization)
 
 <a name="resumo"></a><a name="2."></a>
@@ -24,7 +24,7 @@ Data|Versão|Descrição|Autor
     Outro risco identificado identificado está relacionado à "pessoas", pois a sprint 3 está ocorrendo na Semana Universitária da Universidade de Brasília, onde não ocorrem aulas mas ocorrem oficinas e eventos optativos aos discentes, nessa época, muitos alunos optam por viajar, descansar ou mesmo participar das atividades propostas pelo evento. Nesta sprint temos 1 membro que optou por viajar e um membro que deseja se desligar do projeto(ainda não é oficial). <br>
       Para tentar evitar que as US não sejam entregues nas datas previstas devido aos possíveis desfalques no grupo e também para disseminar o conhecimento entre os membros, dois <b>Super Pareamentos</b> foram planejados para ocorrerem nos dias <b>24/11/2017 e 26/11/2017</b> na FGA de <b>14h às 18h</b>.</p>
 
-<a name="Sprint Backlog"></a><a name="4."></a>
+<a name="sprint-backlog"></a><a name="4."></a>
 ## Sprint Backlog
 
 | **ID** | **Descrição** | **Pontuação** | **Responsáveis** | Status|
