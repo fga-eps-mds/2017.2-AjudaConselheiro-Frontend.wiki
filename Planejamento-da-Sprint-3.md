@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 22/10/2017|0.1|Criação do documento|[Iolane Andrade](https://github.com/IolaneAndrade) 
+22/10/2017|0.2|Iniciando sprint backlog|[Iolane Andrade](https://github.com/IolaneAndrade) 
 
 ## Sumário
 <a name="sumario"></a><a name="1."></a>
