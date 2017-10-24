@@ -8,7 +8,6 @@ Data|Versão|Descrição|Autor
 2. [Resumo](#resumo)
 3. [O que pode ser feito nessa sprint?](#to-do)
 4. [Quais estórias serão feitas?](#US)
-5. [Como o trabalho poderá ser feito?](#organization)
 
 <a name="resumo"></a><a name="2."></a>
 # Introdução
@@ -58,6 +57,3 @@ A divisão do pareamento nessa sprint foi feita com base no quadro de conhecimen
 * Pontuação: 13
 
 ## Task: Bug no token da autenticação do login. #63
-
-<a name="organization"></a><a name="5."></a>
-# Como o trabalho poderá ser feito?
