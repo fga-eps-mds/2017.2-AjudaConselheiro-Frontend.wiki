@@ -14,7 +14,7 @@ Data|Versão|Descrição|Autor
 * **Sprint Goal:** Finalizar base do sistema e avançar funcionalidades
 * **Scrum Master (SM):** [Matheus Oliveira](https://github.com/MFire30)
 * **Product Owner (PO):** [Iolane Andrade](https://github.com/IolaneAndrade)
-* **Pontos a serem entregues:** 73 pontos
+* **Pontos a serem entregues:** 78 pontos
 
 <a name="to-do"></a><a name="3."></a>
 # O que pode ser feito nessa sprint?
