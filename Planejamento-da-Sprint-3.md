@@ -38,8 +38,8 @@ Stefania| :white_check_mark:
 
 <a name="to-do"></a><a name="3."></a>
 ## O que pode ser feito nessa sprint?
-<b>Inicio da sprint:</b> 21/10/2017
-<b>Fim da sprint:</b> 28/10/2017
+<b>Inicio da sprint:</b> 21/10/2017<br>
+<b>Fim da sprint:</b> 28/10/2017<br>
 <p align="justify">    A sprint 3 tem como seu maior objetivo a integração com a Nuvem Cívica das Checklists, o Cadastro de Agendamentos e cumprir as dívidas técnicas da sprint 2.<br>
     O grande desafio da sprint 3 se encontra na modelagem dos dados do Ajuda Conselheiro para que se adequem ao <a href="https://github.com/AppCivicoPlataforma/AppCivico/blob/master/MetamodeloAPI.md"> modelo de dados</a> da <a href="http://portal.tcu.gov.br/desafio-aplicativos-civicos/nuvem-civica/">Nuvem Cívica</a>. A integração com a Nuvem Cívica foi apontado como risco no <a href="https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Riscos"> Plano de Gerenciamento de Riscos</a> e tentará ser minimizado, a partir do quadro de conhecimento, com a presença de dois membros que apresentam uma boa experiência.<br>
     Outro risco identificado identificado está relacionado à "pessoas", pois a sprint 3 está ocorrendo na Semana Universitária da Universidade de Brasília, onde não ocorrem aulas mas ocorrem oficinas e eventos optativos aos discentes, nessa época, muitos alunos optam por viajar, descansar ou mesmo participar das atividades propostas pelo evento. Nesta sprint temos 1 membro que optou por viajar e um membro que deseja se desligar do projeto(ainda não é oficial). <br>
