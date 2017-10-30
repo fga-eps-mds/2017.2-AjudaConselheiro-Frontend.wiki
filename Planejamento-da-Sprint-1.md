@@ -16,7 +16,6 @@
 # O que pode ser feito nessa sprint?
 Baseado na produtividade baixa da equipe, de acordo com a sprint anterior, cujo o ponto alcançado foi 1,as estórias escolhidas foram escolhidas histórias mais seguras de serem implementadas, podendo assim, ser agregado valor na Sprint e serem cadastradas informações básicas.
 
-
 <a name="US"></a><a name="4."></a>
 # Quais estórias serão feitas?
 A divisão do pareamento nessa sprint foi uma continuidade da Sprint 0, que por si não foi muito produtiva, logo, foi decidido que manter os pareamentos seria mais produtivo, devido o ritmo inicial da metodologia.
@@ -40,9 +39,7 @@ A divisão do pareamento nessa sprint foi uma continuidade da Sprint 0, que por 
 ## Eu, como conselheiro, desejo efetuar o logout no AjudaConselheiro para que eu possa me desconectar do sistema. #20
 * Pareamento: Thiago Ferreira, Gustavo Carvalho
 * Pontuação: 3
-US#12.1 - Checklist de cardápio:
-Responsáveis: Thiago Ferreira e João
-Pontuação: 8
+
 ## Eu, como conselheiro, desejo preencher uma checklist de cardápio para que eu possa avaliar uma escola ao relacioná-la com a checklist. #12.1
 * Pareamento: Thiago Ferreira, João Carlos
 * Pontuação: 8
