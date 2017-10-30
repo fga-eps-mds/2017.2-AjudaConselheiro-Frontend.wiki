@@ -1,0 +1,92 @@
+![](https://i.imgur.com/ml54JRy.png)
+
+## US#01
+* Estória: Eu, como conselheiro, desejo efetuar login no AjudaConselheiro para que eu possa usufruir das ferramentas que o sistema proporciona.
+* Pontuação: 13
+* Responsáveis: Stefânia Bezerra e Filipe Dias
+* Problemas encontrados:
+     - Testes demoraram a ser compreendidos
+* Soluções:
+     - Buscar ajuda com os membros que já entendiam dos testes
+* Análise do Product Owner: A estória cumpre todos os critérios de aceitação estabelecidos.
+* Status: Entregue
+
+## US#16
+* Estória: Eu, como presidente de um conselho, desejo criar um conselho para que meus conselheiros possam se vincular a ele.
+* Pontuação: 13
+* Responsáveis: Matheus Oliveira e Gabriel Ziegler
+* Problemas encontrados:
+     - Dupla ausente
+* Soluções:
+     - Tentar parear em horários mais compatíveis
+* Análise do Product Owner: A estória não cumpre todos os critérios de aceitação.
+* Status: Pendente
+
+## US#20
+* Estória: Eu, como conselheiro, desejo efetuar o logout no AjudaConselheiro para que eu possa me desconectar do sistema.
+* Pontuação: 3
+* Responsáveis: Thiago Felix e Gustavo Carvalho
+* Problemas encontrados:
+     - Conflitos internos devido a trabalhos que foram executados por pessoas que não eram responsáveis
+* Soluções:
+     - Arrumar o que foi executado em outro pareamento para a dupla designada
+* Análise do Product Owner: A estória cumpre todos os critérios de aceitação estabelecidos.
+* Status: Entregue
+
+## US#07
+* Estória: Eu, como conselheiro, desejo criar uma conta no AjudaConselheiro para que eu possa ter acesso às ferramentas que o sistema me oferece.
+* Pontuação: 13
+* Responsáveis: Iolane Andrade e Amanda Pires
+* Problemas encontrados:
+     - Problemas familiares
+
+* Soluções:
+     - 
+* Análise do Product Owner: A estória não cumpre todos os critérios de aceitação.
+* Status: Pendente
+
+## US#11.3
+* Estória: Eu, como conselheiro, desejo pesquisar uma escola para que eu possa adicioná-la a um evento.
+* Pontuação: 8
+* Responsáveis:Gabriel Viana e Caio Azevedo
+* Problemas encontrados:
+     - API de escolas.
+     - Forma de tratar os dados dos municípios.
+* Soluções:
+     - Tratar os dados por expressão regular.
+     - Entender a comunicação da API.
+* Análise do Product Owner: A estória cumpre todos os critérios de aceitação.
+* Status: Entregue
+
+## US#12.1
+* Estória: Eu, como conselheiro, desejo preencher uma checklist de cardápio para que eu possa avaliar uma escola ao relacioná-la com a checklist.
+* Pontuação: 8
+* Responsáveis: João Carlos e Thiago Ferreira
+* Problemas encontrados:
+     - 
+* Soluções:
+     - 
+* Análise do Product Owner: A estória cumpre todos os critérios de aceitação. 
+* Status: Entregue
+
+## Análise do Scrum Master
+A Sprint 1 foi mais proveitosa, algumas duplas conseguiram aproveitar muito bem o pareamento, os testes começaram a fazer sentido para aqueles que não estavam compreendendo nada sobre o assunto e comparada a Sprint 0, essa foi uma sprint onde as metas começaram a ser atingidas.
+Alguns critérios de aceitação se mostraram ambíguos, o que deixou interpretações abertas, logo, o Product Owner havia pensado em algo e a dupla responsável pela estória acabou divergindo um pouco em alguns pontos no critério. Nada que prejudicasse a entrega a ponto da estória não ser aceita
+## Burndown
+
+![]()
+
+## Velocity
+
+
+![]()
+
+## Quadro de presença (Daily Scrum)
+
+![](https://i.imgur.com/USFOdNT.png)
+
+### Quadro de conhecimento
+
+![Quadro de Conhecimento](https://i.imgur.com/XK4WDum.png)
+![Legenda Quadro de Conhecimentos](https://i.imgur.com/TL4Tm8G.png)
+
