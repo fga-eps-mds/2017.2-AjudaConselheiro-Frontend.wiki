@@ -6,7 +6,7 @@
 |Plano de Internet Banda Larga | R$84,90 | 12 por 2,5 meses | R$ 2.547,00 | 
 |CEB | R$ 364,80 | 2.5 meses | R$ 907,00
 | Coach |R$ 31,84 / semana | 2 por 9 semanas | R$ 573,12 |
-| -| -| Custo Total | R$ 29.817,52|
+| Custo Total | -| -| R$ 29.817,52|
 
 ## Valor Planejado (PV) e Custo Real (AC)
 
