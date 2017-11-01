@@ -1,7 +1,3 @@
-Data|Versão|Descrição|Autor
------|------|---------|-------
-21/10/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
-
 # Sumário
 <a name="sumario"></a><a name="1."></a>
 1. [Sumário](#sumario)
