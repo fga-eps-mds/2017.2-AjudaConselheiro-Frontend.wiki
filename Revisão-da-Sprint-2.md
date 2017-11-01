@@ -1,8 +1,3 @@
-Data|Versão|Descrição|Autor
------|------|---------|-------
-21/10/2017|0.1|Criação do documento|[Matheus Oliveira](https://github.com/MFire30)
-24/10/2017|0.2|Finalização do documento|[Matheus Oliveira](https://github.com/MFire30)
-
 # Sumário
 <a name="sumario"></a><a name="1."></a>
 1. [Sumário](#sumario)
@@ -110,14 +105,18 @@ Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores pr
 É possível notar que quando uma US é enviada para o quadro “Testing” no ZenHub, ela fica na seção por muito tempo. Isso, juntamente com as dificuldades citadas por cada uma das duplas, indica novamente a necessidade de melhorar o conhecimento nos testes da plataforma. Várias US não estão sendo entregues por não passarem no requisito de testes.
 
 ## Burndown
-![](https://imgur.com/TzWHQ7f.png)
+![](https://imgur.com/IkVfsGV.png)
+
+[Clique aqui para acessar a imagem do Burndown](https://imgur.com/IkVfsGV.png)
 
 **Análise:** O burndown da Sprint 2 está indicando que existem alguns problemas no desenvolvimento das US. Existem algumas possibilidades, como US muito grandes (Necessitando serem quebradas em menores), duplas não produtivas, dentre outros. Porém, pela análise do que foi discutido, os testes de cada US aparentemente estão forçando as US a serem entregues no final da Sprint.
 	
 **Ação a ser tomada:** Sugerir um dojo de testes para a próxima sprint; quebrar mais ainda as US.
 
 ## Velocity
-![](https://imgur.com/g1FrdAt.png)
+![](https://imgur.com/zzHGv5r.png)
+
+[Clique aqui para acessar a imagem do Velocity](https://imgur.com/zzHGv5r.png)
 
 **Análise:** O velocity da Sprint 2 aumentou em relação aos outros das Sprints passadas. Como a Sprint 0 teve um velocity muito baixo, os demais seguem prejudicados. Se considerar apenas as últimas duas Sprints, o velocity é mais estável e consegue indicar, provavelmente, o desempenho de produção do Time Scrum.
 
