@@ -21,6 +21,7 @@ Data|Versão|Descrição|Autor
 ## Valor Agregado (EV)
 
 <p align="justify">Diferente do Valor Planejado(PV) e do Custo Real(AC), o Valor Agregado(EV) se difere em cada Sprint dependendo do desempenho da equipe na mesma. O Valor Agregado reflete a produtividade da equipe em cima dos custos, onde é visível  que a equipe está fazendo as entregas conforme o planejado. Para o cálculo do valor agregado, é necessário saber que:</p> 
+
 * Porcentagem Concluída na Sprint (PPC);
 * Valor Planejado (PV);
 * Pontos Concluídos (PC);
@@ -28,23 +29,24 @@ Data|Versão|Descrição|Autor
 
 Logo:
 
-**PPC = PC / PP**
-**EV = PC / PP**
+** PPC = PC / PP **
+** EV = PC / PP **
  
 ## Variação do Custo (CV) e Variação do Prazo (SV)
  
 <p align="justify">Variações de Custo(CV) é o valor que diverge, seja débito ou excedente, do orçamento planejado em um determinado ponto do projeto como a diferença entre o valor agregado e o custo real. Já a Variação de Prazo(SV) Indica se o projeto está adiantado ou atrasado em relação ao tempo estimado para a realização do projeto em um determinado momento.<br>
 As Variações de Custo(CV) e a Variação de Prazo(SV) apresentarão valores iguais em todas as sprints pois são baseadas nos valores de Custo Real e Valor Planejado, respectivamente. 	Logo temos:</p>
 
-**CV = EV - AC**
-**SV = EV - PV **
+** CV = EV - AC **
+** SV = EV - PV **
 
 ## Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
  
 <p align="justify">Índice de Desempenho de Custo (CPI) Indica e eficiência dos custos de tudo que foi orçado. Já o Índice de Desempenho de Prazo (SPI) Indica se o cronograma é eficiente.<br>
 Assim como as variações, os índices refletem as mesmas características, onde seus valores são iguais nas Sprints. A fórmula para o cálculo destes índices encontra-se abaixo:</p>
-**CV = EV / AC**
-**SV = EV / PV**
+
+** CV = EV / AC **
+** SV = EV / PV **
 
 
 
