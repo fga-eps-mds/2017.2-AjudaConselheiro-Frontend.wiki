@@ -1,3 +1,9 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+01/11/2017|0.1|Gerência de custos|Iolane Andrade|
+
+
+
 ## Custo da Release 2
 
 |Recursos| Preço Unitário | Quantidade| Preço Total|
