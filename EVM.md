@@ -29,24 +29,24 @@ Data|Versão|Descrição|Autor
 
 Logo:
 
-<b> PPC = PC / PP </b>
-<b> EV = PC / PP </b>
+<p><b> PPC = PC / PP </b> <br>
+<b> EV = PC / PP </b> </p>
  
 ## Variação do Custo (CV) e Variação do Prazo (SV)
  
 <p align="justify">Variações de Custo(CV) é o valor que diverge, seja débito ou excedente, do orçamento planejado em um determinado ponto do projeto como a diferença entre o valor agregado e o custo real. Já a Variação de Prazo(SV) Indica se o projeto está adiantado ou atrasado em relação ao tempo estimado para a realização do projeto em um determinado momento.<br>
 As Variações de Custo(CV) e a Variação de Prazo(SV) apresentarão valores iguais em todas as sprints pois são baseadas nos valores de Custo Real e Valor Planejado, respectivamente. 	Logo temos:</p>
 
-<b> CV = EV - AC </b>
-<b> SV = EV - PV </b>
+<p> <b> CV = EV - AC </b> <br>
+<b> SV = EV - PV </b> <br> </p>
 
 ## Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
  
 <p align="justify">Índice de Desempenho de Custo (CPI) Indica e eficiência dos custos de tudo que foi orçado. Já o Índice de Desempenho de Prazo (SPI) Indica se o cronograma é eficiente.<br>
 Assim como as variações, os índices refletem as mesmas características, onde seus valores são iguais nas Sprints. A fórmula para o cálculo destes índices encontra-se abaixo:</p>
 
-<b> CV = EV / AC </b>
-<b> SV = EV / PV </b>
+<p><b> CV = EV / AC </b> <br>
+<b> SV = EV / PV </b> </p>
 
 
 
