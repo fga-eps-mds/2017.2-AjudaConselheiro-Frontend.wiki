@@ -6,6 +6,8 @@
 
 ### Release 02
 
+* [EVM](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/EVM)
+
 * Sprint 0
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-0)
   - [Review da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Review-da-Sprint-0)
