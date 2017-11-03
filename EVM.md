@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-01/11/2017|0.1|Gerência de custos|Iolane Andrade|
+30/10/2017|0.1|Gerência de custos|Iolane Andrade|
 02/11/2017|0.2|Custo da release| Iolane Andrade|
 
 
