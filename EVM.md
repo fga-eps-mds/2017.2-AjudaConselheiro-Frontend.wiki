@@ -1,18 +1,22 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/11/2017|0.1|Gerência de custos|Iolane Andrade|
+02/11/2017|0.2|Custo da release| Iolane Andrade|
 
 
 
 ## Custo da Release 2
 
+A release 2 será desenvolvida utilizando metodologias ágeis, sendo definidas sprints de 7 dias. De acordo com os valores definidos no [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Termo-de-Abertura-do-Projeto) o valor da hora por aluno é de R$ 15,92 e levando em consideração que cada membro dedica 15 horas de trabalho por sprint para a realização dessa segunda fase, o trabalho de cada membro custa R$ 238,80 por sprint. Somando ao gastos com aquisições necessárias como internet, energia, servidor e consultorias dos coaches, a release 2 está orçada em R$ 29879,32 (vinte e nove mil oitocentos e setenta e nove reais e trinta e dois centavos).
+
 |Recursos| Preço Unitário | Quantidade| Preço Total|
 |---------|-----------|------------|-------------|
-|Custo de mão-de-obra | R$ 238.8,00 / semana | 12 por 9 semanas | R$ 25.790,40 |
-|Plano de Internet Banda Larga | R$84,90 | 12 por 2,5 meses | R$ 2.547,00 | 
+|Custo de mão-de-obra | R$ 238,80 / semana | 12 por 9 semanas | R$ 25.790,40 |
+|Plano de Internet Banda Larga | R$ 84,90 | 12 por 2,5 meses | R$ 2.547,00 | 
 |CEB | R$ 364,80 | 2.5 meses | R$ 907,00
+|Droplet Digital Ocean (mês)| R$ 15,45 | 1 mês| R$ 61,80|
 | Coach |R$ 31,84 / semana | 2 por 9 semanas | R$ 573,12 |
-| Custo Total | -| -| R$ 29.817,52|
+| Custo Total | -| -| R$ 29.879,32|
 
 ## Valor Planejado (PV) e Custo Real (AC)
 
