@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor
 
 * **Scrum Master (SM):** [Iolane Andrade](https://github.com/IolaneAndrade)
 * **Product Owner (PO):** [Stefânia Bezerra da Silva](https://github.com/stebezs)
-* **Pontos planejados:** 79 pontos, sendo 31 pontos de divida da sprint 2.
+* **Pontos planejados:** 87 pontos, sendo 31 pontos de divida da sprint 2.
 * **Sprint Goal:** O objetivo da sprint 3 é integrar as checklists à Nuvem Cívica, cadastrar agendamentos e cumprir as dívidas da sprint 2.
 
 Membro|Presença
