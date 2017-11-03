@@ -7,7 +7,8 @@ Data|Versão|Descrição|Autor
 
 ## Custo da Release 2
 
-A release 2 será desenvolvida utilizando metodologias ágeis, sendo definidas sprints de 7 dias. De acordo com os valores definidos no [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Termo-de-Abertura-do-Projeto) o valor da hora por aluno é de R$ 15,92 e levando em consideração que cada membro dedica 15 horas de trabalho por sprint para a realização dessa segunda fase, o trabalho de cada membro custa R$ 238,80 por sprint. Somando ao gastos com aquisições necessárias como internet, energia, servidor e consultorias dos coaches, a release 2 está orçada em R$ 29879,32 (vinte e nove mil oitocentos e setenta e nove reais e trinta e dois centavos).
+<p align="justify">A release 2 será desenvolvida utilizando metodologias ágeis, sendo definidas sprints de 7 dias. De acordo com os valores definidos no <a href="https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Backend/wiki/Termo-de-Abertura-do-Projeto"> Termo de Abertura do Projeto </a> o valor da hora por aluno é de R$ 15,92 e levando em consideração que cada membro dedica 15 horas de trabalho por sprint para a realização dessa segunda fase, o trabalho de cada membro custa R$ 238,80 por sprint. Somando ao gastos com aquisições necessárias como internet, energia, servidor e consultorias dos coaches, a release 2 está orçada em R$ 29879,32 (vinte e nove mil oitocentos e setenta e nove reais e trinta e dois centavos).</p>
+
 
 |Recursos| Preço Unitário | Quantidade| Preço Total|
 |---------|-----------|------------|-------------|
