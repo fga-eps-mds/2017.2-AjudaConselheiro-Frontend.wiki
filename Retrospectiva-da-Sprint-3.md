@@ -1,3 +1,7 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+03/11/2017|0.1|Criação do documento na wiki|[Iolane Andrade](https://github.com/IolaneAndrade)  
+
 # Pontos positivos
 
 ## Pessoas:
