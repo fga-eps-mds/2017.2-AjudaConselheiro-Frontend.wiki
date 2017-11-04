@@ -80,7 +80,7 @@ Data|Versão|Descrição|Autor
 * ZenHub: Adicionar uma nova coluna para atividades de documentação;
 * Tentar implementar code review.
 
-# Observações
+### Observações
 
 O processo ágil trás diversos benefícios em relação a produtividade, entregas constantes e proximidade com o cliente, entretanto o número de entregas em períodos tão curtos, como 1 semana, geram estresse e cansaço psicológico em vários membros. Talvez a questão de RH deveria receber mais atenção para que os membros se motivem a manter-se no projeto até o final, com harmonia e respeito.
 
