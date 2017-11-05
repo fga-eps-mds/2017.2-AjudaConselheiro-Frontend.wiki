@@ -27,6 +27,9 @@
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-3)
   - [Retrospectiva da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Retrospectiva-da-Sprint-3)
 
+* Sprint 5
+  - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-5)
+
 ***
 
 ## Gestão de Portfólios e Projetos
