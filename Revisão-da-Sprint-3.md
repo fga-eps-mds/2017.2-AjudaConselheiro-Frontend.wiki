@@ -10,7 +10,7 @@
 
 ## Velocity
 
-<a href="https://imgur.com/czL2DV6"><img src="https://i.imgur.com/czL2DV6.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/GXh5jXx"><img src="https://i.imgur.com/GXh5jXx.png" title="source: imgur.com" /></a>
 
 ## Quadro de presença nos Dailys
 
