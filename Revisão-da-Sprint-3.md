@@ -1,3 +1,7 @@
-# Resumo
+## Resumo
 
-<a href="https://photos.google.com/album/AF1QipNZ91tv3pI9Q-45l6ZbN8OLs5Cw49f5oiPybegU/photo/AF1QipPTM3BQy0JTPmlV7MUMqXwTm77kZ0WqPmPpyBbc" /></a>
+<a href="https://imgur.com/3VKLs1R"><img src="https://i.imgur.com/3VKLs1R.png" title="source: imgur.com" /></a>
+
+## Quadro de presença nos Dailys
+
+<a href="https://imgur.com/DRkZLCz"><img src="https://i.imgur.com/DRkZLCz.png" title="source: imgur.com" /></a>
