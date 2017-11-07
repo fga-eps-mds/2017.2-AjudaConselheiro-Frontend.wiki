@@ -76,7 +76,7 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 ## Velocity
 
-<a href="https://imgur.com/GXh5jXx"><img src="https://i.imgur.com/GXh5jXx.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/GhLZHFw"><img src="https://i.imgur.com/GhLZHFw.png" title="source: imgur.com" /></a>
 
 ## Quadro de presença nos Dailys
 
