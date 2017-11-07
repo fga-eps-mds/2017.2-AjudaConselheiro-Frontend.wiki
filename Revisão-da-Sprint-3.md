@@ -85,6 +85,12 @@ Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de aco
 
 ## Quadro de presença nos Dailys
 
+<p align="justify">Durante a sprint 3 foi utilizado uma app no Slack para a execução do daily. O intuito do uso dessa ferramenta foi a redução das faltas nos dailys, entretanto não se mostrou muito efetivo, pois o time tinha 6 horas para responder ao bot, mas alguns não respondiam ou quando respondiam procuravam ser bem sucintos. Outro problema encontrado foi a falta de interação do time, pois, por mais que os dados de todos ficassem disponíveis para todo o time, poucos tinham interesse em ler o resultado do daily.</p>
+
+<a href="https://imgur.com/KmSoTuN"><img src="https://i.imgur.com/KmSoTuN.png" title="source: imgur.com" /></a>
+
+Abaixo está a tabela de presença dos dailys da sprint 3.
+
 <a href="https://imgur.com/DRkZLCz"><img src="https://i.imgur.com/DRkZLCz.png" title="source: imgur.com" /></a>
 
 ## Coleta de Métricas
