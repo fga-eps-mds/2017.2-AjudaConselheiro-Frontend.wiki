@@ -37,12 +37,8 @@ A divisão do pareamento continua sendo feita com base no quadro de conhecimento
 * Pontuação: 8
 
 ## Task: Trocar a utilização da classe http para o módulo common/http
-## Task: Testar os métodos de login do usuário
-## Task: Testar o componente de alerta
 ## Task: Utilizar a API do IBGE para a seleção de estado e município na criação de conselho
 ## Task: Atualizar a paleta de cores da aplicação
 ## Task: Refatorar o componente carrousel
-## Task: Corrigir a responsibilidade da navbar
-## Task: Fazer correções na sidebar
 ## Task: Criar tipos de perfil para os usuários
 ## Task: Realizar a associação do perfil ao usuário
