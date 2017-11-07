@@ -2,6 +2,53 @@
 
 <a href="https://imgur.com/3VKLs1R"><img src="https://i.imgur.com/3VKLs1R.png" title="source: imgur.com" /></a>
 
+# Problemas e soluções encontrados durante a sprint
+
+## US#77
+Responsáveis: Filipe e Matheus.
+
+### Quais os problemas enfrentados? 
+* Dificuldade inicial para comunicação com a nuvem; 
+* Dificuldades com mock para testes.
+
+### Quais as soluções encontradas? 
+* Criação de novos tipos de postagem;
+* Pareamentos para pensar em estratégias de como solucionar o problema; 
+* Estudar testes.
+
+## US#59 e 61
+Responsáveis: Thiago Felix e João
+
+### Quais os problemas enfrentados?
+* Os dados do usuário não estavam sendo salvos na hora do login, o que atrapalhou o desenvolvimento de uma das estórias;
+* Teste Http.
+
+### Quais as soluções encontradas? 
+* A parte de login foi refatorada;
+* Mock.
+
+## US#76
+Responsáveis: Gabriel Ziegler e Caio
+### Quais os problemas enfrentados?
+* Detectar mudança de valor de uma variável de um service em um component.
+### Quais as soluções encontradas? 
+* Nenhuma solução foi encontrada para esse problema, procuramos o time de MDS e o coach de MDS e diversos sites que falavam de diferentes abordagens, mas nenhuma funcionou.
+
+## US#46
+Responsáveis: Stefania e Amanda
+### Quais os problemas enfrentados? 
+* Fazer os testes.
+### Quais as soluções encontradas? 
+* descobrir como se faziam os testes http, services, etc.
+
+## US#60
+Responsáveis: Iolane e Gabriel Viana
+### Quais os problemas enfrentados? 
+* As imagens são salvar em base64 e uma imagem gera por volta de 40 mil caracteres, entretanto na nuvem cabem postagens de 4 mil caracteres. Isso inviabilizou a conclusão da US.
+### Quais as soluções encontradas? 
+* Abrir uma [issue](https://github.com/AppCivicoPlataforma/AppCivico/issues/88) e entrar em contato com os responsáveis pela Nuvem Cívica e tentar flexibilizar o espaço.
+
+
 # Análise do SM
 
 ## Burndown
