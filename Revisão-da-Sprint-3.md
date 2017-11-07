@@ -89,7 +89,7 @@ Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de aco
 
 <a href="https://imgur.com/KmSoTuN"><img src="https://i.imgur.com/KmSoTuN.png" title="source: imgur.com" /></a>
 
-Abaixo está a tabela de presença dos dailys da sprint 3.
+Abaixo está a tabela de presença dos dailys da sprint 3, onde o vermelho indica falta e o verde indica presença.
 
 <a href="https://imgur.com/DRkZLCz"><img src="https://i.imgur.com/DRkZLCz.png" title="source: imgur.com" /></a>
 
