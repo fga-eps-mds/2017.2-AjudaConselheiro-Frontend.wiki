@@ -62,6 +62,8 @@ Responsáveis: Iolane e Gabriel Viana
 
 # Análise do SM
 
+Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das métricas para essa sprint.
+
 ## Burndown
 
 <a href="https://imgur.com/czL2DV6"><img src="https://i.imgur.com/czL2DV6.png" title="source: imgur.com" /></a>
