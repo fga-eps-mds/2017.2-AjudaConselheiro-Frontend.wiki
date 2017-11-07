@@ -48,6 +48,15 @@ Responsáveis: Iolane e Gabriel Viana
 ### Quais as soluções encontradas? 
 * Abrir uma [issue](https://github.com/AppCivicoPlataforma/AppCivico/issues/88) e entrar em contato com os responsáveis pela Nuvem Cívica e tentar flexibilizar o espaço.
 
+# Sugestões do Time Scrum
+
+* Atualizar documentos na wiki;
+* MDS precisa estar mais envolvido com a metodologia;
+* GPP: Atualizar EVM;
+* Necessidade de treinamento/dojo de testes;
+* Selecionar membros de MDS para auxiliar os trabalhos do Scrum Master e PO.
+* Estudar forma de modelagem dos dados para enviar uma checklist completa, com imagens e textos, para a Nuvem Cívica;
+* Abrir issue para debater sobre o espaço fornecido pela Nuvem Cívica;
 
 # Análise do SM
 
