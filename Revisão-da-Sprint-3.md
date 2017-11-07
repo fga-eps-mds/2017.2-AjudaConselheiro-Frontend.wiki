@@ -2,6 +2,8 @@
 
 <a href="https://imgur.com/3VKLs1R"><img src="https://i.imgur.com/3VKLs1R.png" title="source: imgur.com" /></a>
 
+A sprint 3 previa grande esforço para sanar atrasos das sprints passadas. Uma grande dificuldade identificada com base nas sprints anteriores estava ligada principalmente a integração com a Nuvem Cívica, logo, foram planejadas duas reuniões ao longo da semana, uma com o objetivo de concluir a divida de pontuação do Product Backlog, que estava atrasada, e a outra com o intuito de realizar um Super-pareamento com a intenção de compartilhar conhecimento sobre a comunicação com a Nuvem Cívica. Também estava previsto uma atividade de code review sugerido pelo SM da sprint 2. Alguns problemas, como tempo e comunicação, durante a sprint levaram com que apenas a reunião de pontuação do Product Backlog ocorresse.
+
 # Problemas e soluções encontrados durante a sprint
 
 ## US#77
