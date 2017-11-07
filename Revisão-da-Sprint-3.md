@@ -95,3 +95,7 @@ Em vermelho temos:
 * src/app/council-group/create
 * src/app/layouts/alert
 * src/app/user/login
+
+<a href="https://imgur.com/9GwTVin"><img src="https://i.imgur.com/9GwTVin.png" title="source: imgur.com" /></a>
+
+<a href="https://imgur.com/d1Nv2TG"><img src="https://i.imgur.com/d1Nv2TG.png" title="source: imgur.com" /></a>
