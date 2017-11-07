@@ -66,7 +66,13 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 ## Burndown
 
-<a href="https://imgur.com/czL2DV6"><img src="https://i.imgur.com/czL2DV6.png" title="source: imgur.com" /></a>
+Na imagem abaixo temos o Burndown da sprint 3 onde a linha verde representa os pontos planejados para a sprint, a linha azul representa os pontos executados durante a sprint e a linha amarela representa os pontos de débito contidos na sprint.
+
+<a href="https://imgur.com/fGkP7QY"><img src="https://i.imgur.com/fGkP7QY.png" title="source: imgur.com" /></a>
+
+** Análise: ** Ao observarmos o gráfico é possível concluir que os pontos planejados só são entregues ao final da sprint, provavelmente as dificuldades com a tecnologia, principalmente testes, e a integração com a Nuvem Cívica influenciem nessas entregas tardias. 
+
+** Ação a ser tomada: ** Dojo de testes.
 
 ## Velocity
 
