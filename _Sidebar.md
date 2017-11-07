@@ -1,9 +1,3 @@
-### Release 01
-
-* [Apresentação R01](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Apresenta%C3%A7%C3%A3o)
-* [Postmortem](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Postmortem)
-* [Notas da Release](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Notas-da-Release)
-
 ### Release 02
 
 * [EVM](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/EVM)
@@ -37,6 +31,12 @@
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-5)
 
 ***
+
+### Release 01
+
+* [Apresentação R01](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Apresenta%C3%A7%C3%A3o)
+* [Postmortem](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Postmortem)
+* [Notas da Release](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Notas-da-Release)
 
 ## Gestão de Portfólios e Projetos
 * [Termo de Abertura de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo1/wiki/Termo-de-Abertura-do-Projeto)
