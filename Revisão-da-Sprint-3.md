@@ -1,3 +1,8 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+06/11/2017|0.1|Criação do documento na wiki|[Iolane Andrade](https://github.com/IolaneAndrade)  
+07/11/2017|0.1|iniciando algumas análises |[Iolane Andrade](https://github.com/IolaneAndrade) 
+
 # Resumo
 
 <a href="https://imgur.com/3VKLs1R"><img src="https://i.imgur.com/3VKLs1R.png" title="source: imgur.com" /></a>
