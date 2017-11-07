@@ -76,12 +76,12 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 ## Velocity
 
-No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos de débito contidos nas sprints, na barra azul temos os pontos planejados na sprint e em verde os pontos entregues, já a linha vermelha representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.
+<p align="justify"> No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos de débito contidos nas sprints, na barra azul temos os pontos planejados na sprint e em verde os pontos entregues, já a linha vermelha representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.</p>
 
 <a href="https://imgur.com/GhLZHFw"><img src="https://i.imgur.com/GhLZHFw.png" title="source: imgur.com" /></a>
 
-Ao analisarmos o gráfico é possível observar um grande gargalo entre os pontos planejados e os pontos entregues por sprint, entretanto, também podemos observar uma melhora da produtividade do time.
-Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de acordo com o velocity da equipe, ou seja, por volta de 29,5 pontos.
+<p align="justify"> Ao analisarmos o gráfico é possível observar um grande gargalo entre os pontos planejados e os pontos entregues por sprint, entretanto, também podemos observar uma melhora da produtividade do time.
+Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de acordo com o velocity da equipe, ou seja, por volta de 29,5 pontos.</p>
 
 ## Quadro de presença nos Dailys
 
