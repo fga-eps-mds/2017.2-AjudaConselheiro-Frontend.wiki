@@ -106,8 +106,8 @@ Abaixo está a tabela de presença dos dailys da sprint 3, onde o vermelho indic
 
 <a href="https://imgur.com/2y4AXEN"><img src="https://i.imgur.com/2y4AXEN.png" title="source: imgur.com" /></a>
 
-Em vermelho temos:
-
+Abaixo temos os nomes dos arquivos que merecem atenção devida a baixa cobertura de código.
+Lista de documentos em vermelho:
 * src/app/council-group/create
 * src/app/layouts/alert
 * src/app/user/login
