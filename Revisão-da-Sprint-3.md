@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 06/11/2017|0.1|Criação do documento na wiki|[Iolane Andrade](https://github.com/IolaneAndrade)  
-07/11/2017|0.1|iniciando algumas análises |[Iolane Andrade](https://github.com/IolaneAndrade) 
+07/11/2017|0.2|iniciando algumas análises |[Iolane Andrade](https://github.com/IolaneAndrade) 
 
 # Resumo
 
@@ -111,6 +111,9 @@ Lista de arquivos que estão em vermelho na imagem acima:
 * src/app/council-group/create
 * src/app/layouts/alert
 * src/app/user/login
+
+A complexidade do código na sprint 3 estava em média 6, com 1 duplicação e o numero de linhas avançou para 1058.
+O arquivo com maior complexidade da sprint foi o PostService com complexidade 27. A complexidade 27 significa que as funções deste componente possui listas longas de parâmetros e isso dificulta o seu uso e é mais pesada para testar. 
 
 <a href="https://imgur.com/9GwTVin"><img src="https://i.imgur.com/9GwTVin.png" title="source: imgur.com" /></a>
 
