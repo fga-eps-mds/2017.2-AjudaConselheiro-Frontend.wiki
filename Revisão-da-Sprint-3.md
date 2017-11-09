@@ -119,6 +119,8 @@ O arquivo com maior complexidade da sprint foi o PostService com complexidade 27
 
 <a href="https://imgur.com/d1Nv2TG"><img src="https://i.imgur.com/d1Nv2TG.png" title="source: imgur.com" /></a>
 
+## Alinhamento de Conhecimento
+
 <a href="https://imgur.com/o3vNJ4L"><img src="https://i.imgur.com/o3vNJ4L.png" title="source: imgur.com" /></a>
 
 <a href="https://imgur.com/Al7ie6p"><img src="https://i.imgur.com/Al7ie6p.png" title="source: imgur.com" /></a>
