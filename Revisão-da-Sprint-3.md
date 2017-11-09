@@ -128,4 +128,4 @@ Abaixo estão as atualizações dos quadros de conhecimento durante a sprint 3.
 <a href="https://imgur.com/Al7ie6p"><img src="https://i.imgur.com/Al7ie6p.png" title="source: imgur.com" /></a>
 
 <p align="justify"> Ao analisarmos os quadros é possível notar que o conhecimento em relação a testes continua sendo uma preocupação, pois afeta as entregas por falta de cobertura  aceitável. <br>
-A média de conhecimentos continua semelhante ao da sprint 2.</p>
+A média de conhecimentos continua semelhante ao da sprint 2 e o dojo de testes continua sendo uma sugestão para a próxima sprint. </p>
