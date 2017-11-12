@@ -40,35 +40,64 @@ O objeto dessas sugestões é verificar como o time visualiza o projeto e quais 
 
 <a name="po"></a><a name="1."></a>
 # Análise do PO
+Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
+
+* Falta completar US que estão estão faltando;
+* Falta integrar componentes do site;
+* Falta fazer deploy da aplicação
 
 <a name="sm"></a><a name="1."></a>
 # Análise do SM
+Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das métricas para a Sprint 4.
 
 ## Visão Geral
+Na Sprint 4 foram planejadas estórias que não haviam dependência de umas comm a outra, como havia acontecido em sprint anteriores, e uma dupla ficou responsável por realizar tasks que refatoravam algumas funcionalidades e realizava teste de uma componente.
+
+No final da Sprint, dos 42 pontos planejados, apenas 21 foram entregues, isso equivale há duas estórias concluídas (US#90, US#92).
 
 ## Burndown
+
+Na imagem abaixo temos o Burndown da sprint 3 onde a linha verde representa os pontos planejados para a sprint, a linha azul representa os pontos executados durante a sprint e a linha amarela representa os pontos de débito contidos na sprint.
+
 ![](https://imgur.com/Hs77kmv.png)
 
+**Análise:** Ao observar o gráfico é notório perceber que a maior parte das estórias são entregues do meio para o final da Sprint, alguns tiveram dificuldades em mapear os dados que deveriam ser pegos da nuvem para a funcionalidade da aplicação e também em como comunicar dois componentes assíncronos da aplicação.
+
 ## Velocity
+No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos entregues, na barra azul temos os pontos que não foram entregues e em verde os pontos planejados, já a linha amarela representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.
+
 ![](https://imgur.com/OZTaaoC.png)
+
+**Análise: ** Ao analisarmos o gráfico é possível observar que houve uma queda no tocante aos pontos entregues pela Sprint. Portanto, para a Sprint 5 é sugerido que a escolha de pontos planejados seja de acordo com o velocity da equipe, ou seja, por volta de 27,8 pontos.
 
 ## Quadro de presença nos Dailys
 ![](https://imgur.com/ZD8V7rJ.png)
+
+**Observações:** Domingo (15/10) não teve Daily. Sábado (21/10) é o dia em que é realizada a troca de Sprints.
+
+**Análise:** Conforme notado na Sprint anterior, com a falta de participação do daily via o bot do Slack, as reuniões feitas via Discord voltaram a acontece. Algumas faltas aconteceram, porem, pelo menos um membro da dupla estava presente durante o evento, e informava a sua dupla o que havia acontecido.
 
 ## Coleta de métricas
 
 ### Casos de testes
 ![](https://imgur.com/wkdiTCX.png)
 ![](https://imgur.com/7RyQ8Hw.png)
-
-### Issues
-![]()
+A cobertura de teste aumentou consideravelmente (82%), porem alguns arquivos ainda merecem atenção, sendo esses login, scheduling e alerts. Porém, a cobertura ainda está abaixo da tolerância, que fora descrita do documento de Qualidade.
 
 ### Complexidade
 ![](https://imgur.com/U5ioYD7.png)
 
+A classe de pior complexidade até o momento é a de Checklist, que apresenta dois conteúdos duplicados. 
+As demais classes estão no padrão proposto no documento.
+
 ### Alinhamento de conhecimento
 ![](https://imgur.com/N2HH60R.png)
 
+Conforme o andamento do projeto, o alinhamento de conhecimento entre os membros da equipe estão quase estável, porém alguns membros ainda precisam de ajustes com os testes das funcionalidades. 
+Para melhorar o déficit em conhecimento de testes, foi planejado um dojo para a próxima Sprint.
+
 ### Nível de motivação
 ![](https://imgur.com/WxbhDuT.png)
+
+A motivação da equipe anda um pouco abalada. 
+A ação que será tomada é trabalhar na motivação dos membros.
