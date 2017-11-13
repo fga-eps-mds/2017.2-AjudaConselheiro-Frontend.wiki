@@ -1,3 +1,5 @@
+# Coração Resplandecente
+
 Seu sorriso é tão resplandecente
 Que deixou meu coração alegre
 Me dê a mão
@@ -28,3 +30,24 @@ Vem comigo por este caminho
 Me dê a mão
 Pra fugir desta terrível escuridão
 
+# Num um dia
+
+Um dia frio
+Um bom lugar pra ler um livro
+E o pensamento lá em você
+Eu sem você não vivo
+Um dia triste
+Toda fragilidade incide
+E o pensamento lá em você
+E tudo me divide
+
+Longe da felicidade e todas as suas luzes
+Te desejo como ao ar
+Mais que tudo
+És manhã na natureza das flores
+
+Mesmo por toda riqueza dos sheiks árabes
+Não te esquecerei um dia
+Nem um dia
+Espero com a força do pensamento
+Recriar a luz que me trará você
