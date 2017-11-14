@@ -85,3 +85,31 @@ Oh, take me back to the start
 # Love by grace
 
 [CHOREMOS](https://www.youtube.com/watch?v=RokM01YEvSY)
+
+# Sinônimos
+
+Quanto o tempo o coração leva pra saber
+
+Que o sinônimo de amar é sofrer
+
+No aroma de amores pode haver espinhos
+
+É como ter mulheres e milhões e ser sozinho
+
+Na solidão de casa, descansar
+
+O sentido da vida, encontrar
+
+Ninguém pode dizer onde a felicidade está
+
+O amor é feito de paixões
+
+E quando perde a razão
+
+Não sabe quem vai machucar
+
+Quem ama nunca sente medo
+
+De contar os seus segredos
+
+Sinônimo de amor é amar
