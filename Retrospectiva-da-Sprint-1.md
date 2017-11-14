@@ -113,3 +113,11 @@ Quem ama nunca sente medo
 De contar os seus segredos
 
 Sinônimo de amor é amar
+
+Quem revelará o mistério que tem a fé
+
+E quantos segredos traz o coração de uma mulher
+
+Como é triste a tristeza mendigando um sorriso
+
+Um cego procurando a luz na imensidão do paraíso
