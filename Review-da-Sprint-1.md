@@ -74,12 +74,12 @@ A Sprint 1 foi mais proveitosa, algumas duplas conseguiram aproveitar muito bem 
 Alguns critérios de aceitação se mostraram ambíguos, o que deixou interpretações abertas, logo, o Product Owner havia pensado em algo e a dupla responsável pela estória acabou divergindo um pouco em alguns pontos no critério. Nada que prejudicasse a entrega a ponto da estória não ser aceita
 ## Burndown
 
-![]()
+![](https://imgur.com/C7dyRnP.png)
 
 ## Velocity
 
 
-![]()
+![](https://imgur.com/taF8KFC.png)
 
 ## Quadro de presença (Daily Scrum)
 
@@ -90,3 +90,6 @@ Alguns critérios de aceitação se mostraram ambíguos, o que deixou interpreta
 ![Quadro de Conhecimento](https://i.imgur.com/XK4WDum.png)
 ![Legenda Quadro de Conhecimentos](https://i.imgur.com/TL4Tm8G.png)
 
+### Quadro de sentimentos
+
+![]()
