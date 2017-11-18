@@ -20,60 +20,38 @@ Data|Versão|Descrição|Autor
 ## Ferramentas:
 
 * Maior entendimento e aceitação do membros de MDS acerca do Travis;
-* Todas estão funcionando OK;
-* Discord, TSLint e telegram estão suprindo muito bem suas necessidades;
-* Melhoria no uso do CodeBeat;
-* Bom funcionamento, grande auxilio;
-* não houveram muitos problemas com o Travis.
+* Maior entendimento e aceitação do membros de MDS acerca do CodeBeat;
+* As ferramentas se mantêm estáveis;
+* Discord, TSLint e telegram continuam suprindo nossas necessidades;
+* Maior aprendizagem na utilização do Karma ft Jasmine;
+* Discord sendo bem utilizado principalmente para as Scrum Daily.
 
 # Pontos negativos
 
 ## Pessoas:
 
-* Dedicação em níveis muito diferentes;
-* Teimosia;
-* Falta de compreensão com a situação do projeto; 
-* Falta de interesse em trabalhar em coisas que não gerem commits; 
-* Falta de atenção nas decisões tomadas nas reuniões presenciais;
-* Aconteceram alguns desentendimentos durante a Sprint;
-* Falta de transparência;
-* Brigas podem afetar o andamento do projeto;
-* Cansaço psicologico;
-* Pouco interesse de algumas partes; 
-* Pouco bom senso em decisões tomadas ao longo da sprint;
-* Desumildade, arrogância, prepotência.
-
+* Dificuldade em manter presença em eventos;
+* Dificuldade em encontrar horário para pareamento;
+* Demora para a respostas dos reviews de código;
+* Pessoas um pouco ignorantes com outros membros.
 
 ## Processos:
 
-* Dificuldade na realização dos eventos;
-* Atrasos;
-* Dependencia de US;
-* Critérios de aceitação poderiam estar melhor definidos.
+* Competição por commit, gerando commits que não agregam muito valor ao produto;
+* Muitas tasks adicionadas à sprint;
+* Planejamento foi praticamente "descartado" após a reunião com o cliente;
+* Conflitos na definição do Sprint Goal, dificultando o entendimento da Sprint.
 
 ## Ferramentas:
 
-* Codebeat não apresentando a cobertura de teste de novo; 
-* DailyBot não funcionando em alguns momentos;
-* A cobertura diminuiu;
-* O time não está tendo controle sobre as ferramentas de teste, é necessário mais conhecimento geral nessa área;
-* Docker ainda nao funciona;
-* dificuldade na abstração de algumas informações;
-* Lentas.
+* Codebeat teve uma pequena instabilidade, mas nada muito alarmante.
+* Parametragem do CodeBeat.
 
 # Planejamento de melhorias para próxima Sprint
 
-* Continuar a lógica de pareamento, onde fica uma pessoa que já conheça a US (Caso seja dívida técnica) e então é feita com base no quadro de conhecimentos;
-* Melhorar a comunicação entre os membros do times: criar um novo grupo no Telegram ou Slack dedicado apenas às decisões e avisos da sprint, pois algumas informações ficam perdidas no grupo do Telegram e geram dúvidas e confusões; 
-* Dividir melhor os trabalhos: Questões de documentos e tasks;
-* Ter mais atenção em relação a dependências entre US;
-* Ensinar MDS a metodologia: Revisar as metodologias utilizadas com MDS, para criarem independência;
-* ZenHub: Adicionar uma nova coluna para atividades de documentação;
-* Tentar implementar code review.
-
-### Observações
-
-O processo ágil trás diversos benefícios em relação a produtividade, entregas constantes e proximidade com o cliente, entretanto o número de entregas em períodos tão curtos, como 1 semana, geram estresse e cansaço psicológico em vários membros. Talvez a questão de RH deveria receber mais atenção para que os membros se motivem a manter-se no projeto até o final, com harmonia e respeito.
-
+* Fazer uma melhor definição do Sprint Goal.
+* Apesar das melhorias, ainda é requerida uma melhor definição dos critérios de aceitação, que vêm sendo melhorados desde a Sprint 1.
+* Limitar melhor o escopo da Sprint Planning, fazendo com que a Sprint seja mais coesa.
+* Fazer uma recapitulação na política de commit adotada pela equipe.
 
 
