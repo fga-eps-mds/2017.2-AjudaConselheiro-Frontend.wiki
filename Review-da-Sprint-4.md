@@ -59,14 +59,18 @@ No final da Sprint, dos 42 pontos planejados, apenas 21 foram entregues, isso eq
 
 Na imagem abaixo temos o Burndown da sprint 3 onde a linha verde representa os pontos planejados para a sprint, a linha azul representa os pontos executados durante a sprint e a linha amarela representa os pontos de débito contidos na sprint.
 
-![](https://imgur.com/Hs77kmv.png)
+![](https://imgur.com/OxpbkT9.png)
+
+Link da imagem: https://imgur.com/OxpbkT9
 
 **Análise:** Ao observar o gráfico é notório perceber que a maior parte das estórias são entregues do meio para o final da Sprint, alguns tiveram dificuldades em mapear os dados que deveriam ser pegos da nuvem para a funcionalidade da aplicação e também em como comunicar dois componentes assíncronos da aplicação.
 
 ## Velocity
 No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos entregues, na barra azul temos os pontos que não foram entregues e em verde os pontos planejados, já a linha amarela representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.
 
-![](https://imgur.com/OZTaaoC.png)
+![](https://imgur.com/gcOft82.png)
+
+Link da imagem: https://imgur.com/gcOft82
 
 **Análise: ** Ao analisarmos o gráfico é possível observar que houve uma queda no tocante aos pontos entregues pela Sprint. Portanto, para a Sprint 5 é sugerido que a escolha de pontos planejados seja de acordo com o velocity da equipe, ou seja, por volta de 27,8 pontos.
 
