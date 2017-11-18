@@ -32,7 +32,7 @@ A divisão do pareamento continua sendo feita com base no quadro de conhecimento
 * Pareamento: Filipe Dias, João Carlos
 * Pontuação: 13
 
-## Eu, como conselheiro, desejo criar uma visita para que outros conselheiros possam saber quando haverá uma visita a uma escola. #59
+## Eu, como conselheiro, desejo criar uma visita para que outros conselheiros possam saber quando haverá uma visita a uma escola. #108
 * Pareamento: Gabriel Viana, Gustavo Carvalho
 * Pontuação: 8
 
