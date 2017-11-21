@@ -25,31 +25,31 @@ A divisão do pareamento na Sprint 7, assim como nas sprints passadas, foi feita
 # US escolhidas:
 
 <h3> Agendamento - Editar agendamento [Prioridade]</h3>
-<h6>US#127</h6>
+<h6>US#137</h6>
 * Responsáveis: Stefania Bezerra e Gabriel Ziegler
 <br>
 * Pontuação: 8 Pontos
 
 <h3> Agendamento - Deletar agendamento</h3>
-<h6>US#124</h6>
+<h6>US#140</h6>
 * Pontuação: 8 Pontos
 <br>
 * Responsáveis: Caio Azevedo e Iolane Andrade
 
 <h3>Agendamento - Visualizar agendamento</h3>
-<h6>US#4</h6>
+<h6>US#138</h6>
 * Responsáveis: Gustavo Carvalho e Gabriel Viana
 <br>
 * Pontuação: 13 Pontos
 
 <h3>Checklist - Editar checklist</h3>
-<h6>US#4</h6>
+<h6>US#139</h6>
 * Responsáveis: Thiago Ferreira e Matheus Oliveira
 <br>
 * Pontuação: 8 Pontos
 
 <h3>Conselho - Solicitar Conselho</h3>
-<h6>US#4</h6>
+<h6>US#141</h6>
 * Responsáveis: Amanda Vieira e Thiago Rafael
 <br>
 * Pontuação: 8 Pontos
