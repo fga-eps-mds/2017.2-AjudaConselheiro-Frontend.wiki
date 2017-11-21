@@ -36,6 +36,7 @@
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint)
 
 * Sprint 7
+  - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-7)
 ***
 
 ### Release 01
