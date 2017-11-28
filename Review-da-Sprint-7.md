@@ -1,9 +1,82 @@
 # Sumário
 <a name="sumario"></a><a name="1."></a>
 1. [Sumário](#sumario)
-2. [Resumo](#resumo)
-3. [Code Review](#code)
-4. [Problemas e soluções encontrados durante a sprint](#us-review)
-5. [Sugestões do Time Scrum](#team)
-6. [Análise do PO](#po)
-7. [Análise do SM](#sm)
+2. [Code Review](#code)
+3. [Problemas e soluções encontrados durante a sprint](#us-review)
+4. [Análise do PO](#po)
+
+<a name="code"></a><a name="2."></a>
+# Code Review
+O Code Review foi feito normalmente com todas as duplas de pareamento da Sprint 7, onde cada uma apresentou as modificações realizadas no código. Ao mesmo tempo que a dupla apresentava as features adicionadas, o Product Owner avaliava a situação de cada estória ou task.
+
+<a name="us-review"></a><a name="3."></a>
+# Problemas e soluções encontrados durante a sprint
+
+## Stefania Bezerra e Gabriel Ziegler - US#137 (Foi Atualizada para a US#146)
+### Problemas Enfrentados:
+* Falta de tempo para parear
+* Problemas com o agendamento na nuvem.
+### Soluções Encontradas:
+* Nenhuma.
+#### Pontos: 8.
+
+## Caio Azevedo e Iolane Andrade - US#140
+### Problemas Enfrentados:
+* Falta de tempo para parear.
+* Cobertura de teste.
+* Dependência da US#138.
+### Soluções Encontradas:
+* Deletar agendamento específico pelo código de postagem e código de conteúdo.
+#### Pontos: 8.
+
+## Gustavo Carvalho e Gabriel Viana - US#138
+### Problemas Enfrentados:
+* Falta de tempo para parear
+* Atraso por conta dos dados vindo da nuvem 
+* Segundo e terceiro critério não foi feito.
+### Soluções Encontradas:
+* Agendamentos já estão sendo mostrados.
+* Mostram os agendamentos pelo codigo de postagem e código de conteúdo.
+#### Pontos: 13.
+
+## Thiago Ferreira e Matheus Oliveira - US#139
+### Problemas Enfrentados:
+* Falta de tempo para realizar o pareamento.
+* Dificuldades em usar a API.
+* Cobertura de Testes
+### Soluções Encontradas:
+* Nenhuma.
+#### Pontos: 8.
+
+## Amanda Vieira e Thiago Rafael - US#141
+### Problemas Enfrentados:
+* Enviar email;
+* Falta de tempo para realizar o pareamento;
+* Cobertura de Testes.
+### Soluções Encontradas:
+* Solicitar participação;
+* Notificação enviada para o presidente;
+#### Pontos: 8.
+
+## Filipe Dias e João Carlos - TS#142 
+### Problemas Enfrentados:
+* Validação do cpf dentro do componente de registro.
+### Soluções Encontradas:
+* Deletar o componente de cpf.
+* Transferiu os métodos pro componente de registro.
+
+## Filipe Dias - US#146
+### Problemas Enfrentados:
+* Cobertura de teste.
+* Dependência da US#138
+### Soluções Encontradas:
+* Todos os critérios foram realizados com sucesso, exceto o de testes.
+#### Pontos: 8.
+
+<a name="po"></a><a name="4."></a>
+# Análise do PO
+Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
+
+* Falta completar US que estão estão faltando;
+* Algumas US estão com pendencia de critérios de aceitação referente especialmente a testes.
+* US de core do produto ainda é uma pendência a se tratar.
