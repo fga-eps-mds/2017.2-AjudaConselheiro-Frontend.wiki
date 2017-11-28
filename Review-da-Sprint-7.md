@@ -5,6 +5,9 @@
 3. [Problemas e soluções encontrados durante a sprint](#us-review)
 4. [Análise do PO](#po)
 
+# Resumo
+![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-28-00-22-33.png)
+
 <a name="code"></a><a name="2."></a>
 # Code Review
 O Code Review foi feito normalmente com todas as duplas de pareamento da Sprint 7, onde cada uma apresentou as modificações realizadas no código. Ao mesmo tempo que a dupla apresentava as features adicionadas, o Product Owner avaliava a situação de cada estória ou task.
@@ -80,3 +83,63 @@ Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pe
 * Falta completar US que estão estão faltando;
 * Algumas US estão com pendencia de critérios de aceitação referente especialmente a testes.
 * US de core do produto ainda é uma pendência a se tratar.
+
+<a name="sm"></a><a name="7."></a>
+# Análise do SM
+Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das métricas para essa sprint.
+
+## Visão geral
+
+## Burndown
+
+**Análise:** 
+	
+**Ação a ser tomada:** 
+
+## Velocity
+
+**Análise:** 
+
+**Ação a ser tomada:** 
+
+## Quadro de presença nos Dailys
+
+**Observações:** 
+
+**Análise:** 
+	
+**Ação a ser tomada:** 
+
+## Coleta de métricas
+### Casos de testes
+
+
+**Análise:**
+
+**Ação a ser tomada:** 
+
+### Issue
+
+**Análise:** 
+
+**Ação a ser tomada:** 
+
+### Complexidade
+
+
+**Análise:** 
+
+**Ação a ser tomada:** 
+
+### Alinhamento de conhecimento
+
+**Análise:** 
+
+**Ação a ser tomada:** 
+
+### Nível de motivação
+
+
+**Análise:** 
+
+**Ação a ser tomada:** 
