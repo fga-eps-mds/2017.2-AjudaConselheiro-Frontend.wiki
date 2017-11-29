@@ -1,5 +1,6 @@
 ### Release 02
 
+* [Backlog](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Backlog)
 * [EVM](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/EVM)
 
 * Sprint 0
