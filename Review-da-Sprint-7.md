@@ -6,7 +6,7 @@
 4. [Análise do PO](#po)
 
 # Resumo
-![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-28-00-22-33.png)
+![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-29-21-42-54.png)
 
 <a name="code"></a><a name="2."></a>
 # Code Review
@@ -113,29 +113,15 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 ## Coleta de métricas
 ### Casos de testes
 
+![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-29-21-51-05.png)
 
-**Análise:**
-
-**Ação a ser tomada:** 
-
-### Issue
-
-**Análise:** 
-
-**Ação a ser tomada:** 
-
-### Complexidade
-
-
-**Análise:** 
-
-**Ação a ser tomada:** 
+**Análise:** Houve o aumento da cobertura de teste, atingindo a meta de 90% estipulado pela equipe.
 
 ### Alinhamento de conhecimento
 
-**Análise:** 
+![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-29-22-02-50.png)
 
-**Ação a ser tomada:** 
+**Análise:** Observou-se um maior nivelamento entre os componentes do grupo, observando um maior domínio na área de teste.
 
 ### Nível de motivação
 
