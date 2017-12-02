@@ -10,7 +10,7 @@
 * **Sprint Goal:** Corrigir bugs e realizar agendamentos
 * **Scrum Master (SM):** [Thiago Felix](https://github.com/Thiagotrfm)
 * **Product Owner (PO):** [Gabriel Viana](https://github.com/GabrielDViana)
-* **Pontos a serem entregues:** 31 pontos
+* **Pontos a serem entregues:** 26 pontos
 
 <a name="to-do"></a><a name="3."></a> 
 # O que pode ser feito nessa sprint?
