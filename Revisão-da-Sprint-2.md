@@ -86,7 +86,7 @@ As sugestões dadas nessa seção da revisão são feitas por todos os integrant
 
 <a name="po"></a><a name="6."></a>
 # Análise do PO
-Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
+Após a avaliação das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
 
 * Falta completar US que estão estão faltando;
 * Falta US de integração com a nuvem;
