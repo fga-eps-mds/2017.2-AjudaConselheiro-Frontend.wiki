@@ -97,7 +97,7 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 No gráfico abaixo encontra-se o burndown da Sprint 5, onde a linha azul mostra como seria o ideal para a entrega de pontos e a verde mostra como realmente aconteceu. Na linha amarela temos a entrega de pontos que foram estórias de débito. 
 
-![](https://imgur.com/KYlzWO1.png)
+![](https://i.imgur.com/CqNXNie.png)
 
 **Análise**: Percebe-se que as estórias estão sendo entregues a partir do meio até o final da Sprint. Isso dá-se por dificuldades encontradas ao longo da Sprint. Porém, a equipe está sempre transparente com o que está ocorrendo.
 
