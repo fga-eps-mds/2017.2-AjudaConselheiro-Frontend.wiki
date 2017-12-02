@@ -90,7 +90,7 @@ Após a avaliação das US pelo Product Owner (PO), é perguntado o que o PO pen
 
 * Falta completar US que estão estão faltando;
 * Falta US de integração com a nuvem;
-* O produto ainda não está com cara de um produto de verdade.
+* O produto ainda não está com cara de um produto de verdade, ele ainda não é navegável.
 
 <a name="sm"></a><a name="7."></a>
 # Análise do SM
