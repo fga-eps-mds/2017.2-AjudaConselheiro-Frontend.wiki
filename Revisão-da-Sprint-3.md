@@ -5,7 +5,9 @@ Data|Versão|Descrição|Autor
 
 # Resumo
 
-<a href="https://imgur.com/3VKLs1R"><img src="https://i.imgur.com/3VKLs1R.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-TabelaDeEstoriasAceitas.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-TabelaDeEstoriasAceitas.png)
 
 <p align="justify"> A sprint 3 previa grande esforço para sanar atrasos das sprints passadas. Uma grande dificuldade identificada com base nas sprints anteriores estava ligada principalmente a integração com a Nuvem Cívica, logo, foram planejadas duas reuniões ao longo da semana, uma com o objetivo de concluir a divida de pontuação do Product Backlog, que estava atrasada, e a outra com o intuito de realizar um Super-pareamento com a intenção de compartilhar conhecimento sobre a comunicação com a Nuvem Cívica. Também estava previsto uma atividade de code review sugerido pelo SM da sprint 2. Alguns problemas, como tempo e comunicação, durante a sprint levaram com que apenas a reunião de pontuação do Product Backlog ocorresse.</p>
 
@@ -73,7 +75,9 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 <p align="justify"> Na imagem abaixo temos o Burndown da sprint 3 onde a linha verde representa os pontos planejados para a sprint, a linha azul representa os pontos executados durante a sprint e a linha amarela representa os pontos de débito contidos na sprint.</p>
 
-<a href="https://imgur.com/fGkP7QY"><img src="https://i.imgur.com/fGkP7QY.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-burndown.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-burndown.png)
 
 <p align="justify"><b> Análise: </b> Ao observarmos o gráfico é possível concluir que os pontos planejados só são entregues ao final da sprint, provavelmente as dificuldades com a tecnologia, principalmente testes, e a integração com a Nuvem Cívica influenciem nessas entregas tardias. <br>
 
@@ -83,7 +87,9 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 <p align="justify"> No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos de débito contidos nas sprints, na barra azul temos os pontos planejados na sprint e em verde os pontos entregues, já a linha vermelha representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.</p>
 
-<a href="https://imgur.com/GhLZHFw"><img src="https://i.imgur.com/GhLZHFw.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-Velocity.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-Velocity.png)
 
 <p align="justify"> Ao analisarmos o gráfico é possível observar um grande gargalo entre os pontos planejados e os pontos entregues por sprint, entretanto, também podemos observar uma melhora da produtividade do time.
 Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de acordo com o velocity da equipe, ou seja, por volta de 29,5 pontos.</p>
@@ -96,15 +102,21 @@ Logo, para a sprint 4 é sugerido que a escolha de pontos planejados seja de aco
 
 Abaixo está a tabela de presença dos dailys da sprint 3, onde o vermelho indica falta e o verde indica presença.
 
-<a href="https://imgur.com/DRkZLCz"><img src="https://i.imgur.com/DRkZLCz.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-PresencaDailySprint3.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-PresencaDailySprint3.png)
 
 ## Coleta de Métricas
 
 ### Cobertura de Código
 
-<a href="https://imgur.com/eIbygvs"><img src="https://i.imgur.com/eIbygvs.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-cobertura.png">
 
-<a href="https://imgur.com/2y4AXEN"><img src="https://i.imgur.com/2y4AXEN.png" title="source: imgur.com" /></a>
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-cobertura.png)
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-coberturaCdigo.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint3-coberturaCodigo.png)
 
 Abaixo temos os nomes dos arquivos que merecem atenção devida a baixa cobertura de código.
 Lista de arquivos que estão em vermelho na imagem acima:
@@ -123,9 +135,14 @@ O arquivo com maior complexidade da sprint foi o PostService com complexidade 27
 
 Abaixo estão as atualizações dos quadros de conhecimento durante a sprint 3.
 
-<a href="https://imgur.com/o3vNJ4L"><img src="https://i.imgur.com/o3vNJ4L.png" title="source: imgur.com" /></a>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-quadroConhecimento.png">
 
-<a href="https://imgur.com/Al7ie6p"><img src="https://i.imgur.com/Al7ie6p.png" title="source: imgur.com" /></a>
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-quadroConhecimento.png)
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-quadroconhecimento-media.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/sprint3-quadroconhecimento-media.png)
+
 
 <p align="justify"> Ao analisarmos os quadros é possível notar que o conhecimento em relação a testes continua sendo uma preocupação, pois afeta as entregas por falta de cobertura  aceitável. <br>
 A média de conhecimentos continua semelhante ao da sprint 2 e o dojo de testes continua sendo uma sugestão para a próxima sprint. </p>
