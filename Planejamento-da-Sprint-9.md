@@ -54,4 +54,4 @@ Stefania| :white_check_mark:
 |**TS#153**| Ajustar alertas| -- | Amanda/Gustavo | dívida
 |**TS#152**| Validar campos agendamento.| -- | Thiago/ Filipe Dias | dívida 
 |**TS#144**| DEPLOY| -- | Matheus/Gabriel  | dívida
-|**TS#XX**| Ajustar o salvamento de checklists para preencher depois. | -- | Matheus/ João | nova
+|**TS#163**| Ajustar o salvamento de checklists para preencher depois. | -- | Matheus/ João | nova
