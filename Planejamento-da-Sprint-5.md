@@ -24,21 +24,21 @@ A divisão do pareamento continua sendo feita com base no quadro de conhecimento
 <a name="US"></a><a name="4."></a>
 # Quais estórias serão feitas?
 
-## Eu, como conselheiro, desejo visualizar meus dados de cadastro em uma página para que eu possa verificar se meus dados estão corretos. #106
+#### Eu, como conselheiro, desejo visualizar meus dados de cadastro em uma página para que eu possa verificar se meus dados estão corretos. #106
 * Pareamento: Stefânia Bezerra, Thiago Felix
 * Pontuação: 5
 
-## Eu, como conselheiro, desejo criar uma reunião para que outros conselheiros possam saber quando haverá uma reunião do conselho. #107
+#### Eu, como conselheiro, desejo criar uma reunião para que outros conselheiros possam saber quando haverá uma reunião do conselho. #107
 * Pareamento: Filipe Dias, João Carlos
 * Pontuação: 13
 
-## Eu, como conselheiro, desejo criar uma visita para que outros conselheiros possam saber quando haverá uma visita a uma escola. #108
+#### Eu, como conselheiro, desejo criar uma visita para que outros conselheiros possam saber quando haverá uma visita a uma escola. #108
 * Pareamento: Gabriel Viana, Gustavo Carvalho
 * Pontuação: 8
 
-## Task: Trocar a utilização da classe http para o módulo common/http
-## Task: Utilizar a API do IBGE para a seleção de estado e município na criação de conselho
-## Task: Atualizar a paleta de cores da aplicação
-## Task: Refatorar o componente carrousel
-## Task: Criar tipos de perfil para os usuários
-## Task: Realizar a associação do perfil ao usuário
+#### Task: Trocar a utilização da classe http para o módulo common/http
+#### Task: Utilizar a API do IBGE para a seleção de estado e município na criação de conselho
+#### Task: Atualizar a paleta de cores da aplicação
+#### Task: Refatorar o componente carrousel
+#### Task: Criar tipos de perfil para os usuários
+#### Task: Realizar a associação do perfil ao usuário
