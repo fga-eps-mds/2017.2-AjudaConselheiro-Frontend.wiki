@@ -24,42 +24,36 @@ A divisão do pareamento na Sprint 7, assim como nas sprints passadas, foi feita
 
 # US escolhidas:
 
-<h3> Agendamento - Editar agendamento [Prioridade]</h3>
-<h6>US#137</h6>
+### Agendamento - Editar agendamento [Prioridade]
+###### US#137
+
 * Responsáveis: Stefania Bezerra e Gabriel Ziegler
-<br>
 * Pontuação: 8 Pontos
 
-<h3> Agendamento - Deletar agendamento</h3>
-<h6>US#140</h6>
+### Agendamento - Deletar agendamento
+###### US#140
 * Pontuação: 8 Pontos
-<br>
 * Responsáveis: Caio Azevedo e Iolane Andrade
 
-<h3>Agendamento - Visualizar agendamento</h3>
-<h6>US#138</h6>
+### Agendamento - Visualizar agendamento
+###### US#138
 * Responsáveis: Gustavo Carvalho e Gabriel Viana
-<br>
 * Pontuação: 13 Pontos
 
-<h3>Checklist - Editar checklist</h3>
-<h6>US#139</h6>
+### Checklist - Editar checklist
+###### US#139
 * Responsáveis: Thiago Ferreira e Matheus Oliveira
-<br>
 * Pontuação: 8 Pontos
 
-<h3>Conselho - Solicitar Conselho</h3>
-<h6>US#141</h6>
+### Conselho - Solicitar Conselho
+###### US#141
 * Responsáveis: Amanda Vieira e Thiago Rafael
-<br>
 * Pontuação: 8 Pontos
 
-
-<br>
-<h3>Pontuação: 45</h3>
+### Pontuação: 45
 
 # Tasks Definidas:
 
-<h3> Inserir campo de CPF na criação do usuário (Perfil)</h3>
+### Inserir campo de CPF na criação do usuário (Perfil)
 * Responsáveis: João Carlos e Filipe Dias
 
