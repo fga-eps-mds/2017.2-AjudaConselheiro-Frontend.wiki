@@ -50,7 +50,7 @@ Stefania| :white_check_mark:
 |**US#60**|  Adicionar imagens da checklist. | 13 | Caio/Stefânia  | dívida
 |**US#76**|  Associar escola com checklist. | 13 | Gabriel V./Gabriel Z. | dívida
 |**US#91**| Visualizar checklist preenchida. | 8 | Iolane/Thiago Felix  | dívida
-|**TS#156**| Edição checklist. | -- | Thiago/Filipe Dias | dívida
+|**TS#139**| Edição checklist. | -- | Thiago/Filipe Dias | dívida
 |**TS#153**| Ajustar alertas| -- | Amanda/Gustavo | dívida
 |**TS#152**| Validar campos agendamento.| -- | Thiago/ Filipe Dias | dívida 
 |**TS#144**| DEPLOY| -- | Matheus/Gabriel  | dívida
