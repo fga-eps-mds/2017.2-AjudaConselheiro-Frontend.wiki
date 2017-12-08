@@ -45,7 +45,7 @@
 
 * Sprint 8
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-8)
-  - [Review da Sprint]()
+  - [Review da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Review-da-Sprint-7)
   - [Retrospectiva da Sprint]()
 
 * Sprint 9
