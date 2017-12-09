@@ -50,8 +50,8 @@ As Variações de Custo(CV) e a Variação de Prazo(SV) apresentarão valores ig
 <p align="justify">Índice de Desempenho de Custo (CPI) Indica e eficiência dos custos de tudo que foi orçado. Já o Índice de Desempenho de Prazo (SPI) Indica se o cronograma é eficiente.<br>
 Assim como as variações, os índices refletem as mesmas características, onde seus valores são iguais nas Sprints. A fórmula para o cálculo destes índices encontra-se abaixo:</p>
 
-<p><b> CV = EV / AC </b> <br>
-<b> SV = EV / PV </b> </p>
+<p><b> CPI = EV / AC </b> <br>
+<b> SPI = EV / PV </b> </p>
 
 
 
