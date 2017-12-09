@@ -54,4 +54,9 @@ Assim como as variações, os índices refletem as mesmas características, onde
 <b> SPI = EV / PV </b> </p>
 
 
+## Tabela EVM
+
+É possível acessar a tabela completa da EVM [aqui.](https://docs.google.com/spreadsheets/d/1eVB3Lfe7nB_FDwaIhdRjV9IRU_CB4j1VbgO_kNmf8n8/edit?usp=sharing)
+
+
 
