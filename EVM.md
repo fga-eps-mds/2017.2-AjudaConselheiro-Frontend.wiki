@@ -12,12 +12,12 @@ Data|Versão|Descrição|Autor
 
 |Recursos| Preço Unitário | Quantidade| Preço Total|
 |---------|-----------|------------|-------------|
-|Custo de mão-de-obra | R$ 238,80 / semana | 12 por 9 semanas | R$ 25.790,40 |
+|Custo de mão-de-obra | R$ 238,80 / semana | 12 por 10 semanas | R$ 28.656,00 |
 |Plano de Internet Banda Larga | R$ 84,90 | 12 por 2,5 meses | R$ 2.547,00 | 
 |CEB | R$ 364,80 | 2.5 meses | R$ 907,00
 |Droplet Digital Ocean (mês)| R$ 15,45 | 1 mês| R$ 61,80|
-| Coach |R$ 31,84 / semana | 2 por 9 semanas | R$ 573,12 |
-| Custo Total | -| -| R$ 29.879,32|
+| Coach |R$ 31,84 / semana | 2 por 10 semanas | R$ 636,80 |
+| Custo Total | -| -| R$ 31.901,60|
 
 ## Valor Planejado (PV) e Custo Real (AC)
 
