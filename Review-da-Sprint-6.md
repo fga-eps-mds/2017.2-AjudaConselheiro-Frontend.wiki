@@ -2,11 +2,9 @@
 <a name="sumario"></a><a name="1."></a>
 1. [Sumário](#sumario)
 2. [Resumo](#resumo)
-3. [Code Review](#code)
-4. [Problemas e soluções encontrados durante a sprint](#us-review)
-5. [Sugestões do Time Scrum](#team)
-6. [Análise do PO](#po)
-7. [Análise do SM](#sm)
+3. [Problemas e soluções encontrados durante a sprint](#us-review)
+4. [Análise do PO](#po)
+5. [Análise do SM](#sm)
 
 <a name="resumo"></a><a name="2."></a>
 # Resumo
@@ -61,13 +59,6 @@
 ### Soluções encontradas:
 * Nenhum
 
-<a name="team"></a><a name="5."></a>
-# Sugestões do Time Scrum
-
-
-## Sugestões recebidas
-
-
 <a name="po"></a><a name="6."></a>
 # Análise do PO
 Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
@@ -81,6 +72,10 @@ Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pe
 * Houve mais engajamento para a conclusão das estórias
 * O time se encontrava mais integrado
 * Foi executado um dojo de testes e os membros da equipe se mostraram interessados
+* Houve uma melhoria no velocity
+* Bom planejamento da Sprint e bom engajamento do time
+* Commits mais produtivos
+
 
 ## Burndown
 
