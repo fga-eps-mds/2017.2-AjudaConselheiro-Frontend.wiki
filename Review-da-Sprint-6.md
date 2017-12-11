@@ -21,9 +21,9 @@
 
 ## #43 - João e Iolane:
 ### Problemas enfrentados:
-* Nenhum
+* Não estava sendo possível adicionar a modal necessária para a US.
 ### Soluções encontradas:
-* Nenhum
+* Informações da modal foram colocadas na própria página.
 
 ## #127 - Filipe Dias e Thiago Felix:
 ### Problemas enfrentados:
@@ -39,9 +39,9 @@
 
 ## #123 - Thiago Ferreira & Viana:
 ### Problemas enfrentados:
-* Nenhum
+* Nuvem limitando o tamanho máximo de caracteres da checklist
 ### Soluções encontradas:
-* Nenhum
+* refinar ao máximo as checklists a serem passadas
 
 ## #118 - Thiago Ferreira:
 ### Problemas enfrentados:
@@ -68,26 +68,27 @@
 ## Sugestões recebidas
 
 
-
 <a name="po"></a><a name="6."></a>
 # Análise do PO
-
+Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pensa sobre o atual estado do projeto e o que ele sugere que deve ser feito em seguida. O que foi dito:
+* Tasks semelhantes sendo executadas por pares diferentes, logo, isso deve ser verificado.
+* Responsividade ainda é um problema.
 
 <a name="sm"></a><a name="7."></a>
 # Análise do SM
-
-
 ## Visão Geral
 
-* 
+* Houve mais engajamento para a conclusão das estórias
+* O time se encontrava mais integrado
+* Foi executado um dojo de testes e os membros da equipe se mostraram interessados
 
 ## Burndown
 
-No gráfico abaixo encontra-se o burndown da Sprint 5, onde a linha azul mostra como seria o ideal para a entrega de pontos e a verde mostra como realmente aconteceu. 
+No gráfico abaixo encontra-se o burndown da Sprint 6, onde a linha azul mostra como seria o ideal para a entrega de pontos e a verde mostra como realmente aconteceu. 
 
 ![](https://i.imgur.com/PL6x7ue.png)
 
-**Análise**: 
+**Análise**: Por serem poucos pontos, as histórias foram sendo entregues sem muitos problemas e ao longo da semana.
 
 ## Velocity
 
@@ -95,24 +96,18 @@ O gráfico abaixo é encontrado o velocity da equipe. A barra azul representa os
 
 ![](https://i.imgur.com/HVBCJa3.png)
 
-**Análise**: 
+**Análise**: Velocity se manteve estável e sem débitos na sprint 6.
 
 # Coleta de Métricas
 
-## Casos de Testes
-
-![]()
-
-**Análise**: 
-
 ## Alinhamento de Conhecimento
 
-![](https://i.imgur.com/Td90feV.png)
+![](https://i.imgur.com/4XgUPqx.png)
 
-**Análise**: 
+**Análise**: O quadro de conhecimento se manteve estável, apesar do dojo de testes executado na sprint 6.
 
 ## Nível de Motivação
 
 ![](https://i.imgur.com/ungPpBQ.png)
 
-**Análise**: 
+**Análise**: Cada vez mais a motivação diminui, devido aos conflitos de entregas com outras matérias ou pelo próprio projeto.
