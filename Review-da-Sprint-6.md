@@ -15,7 +15,6 @@
 
 <a name="code"></a><a name="3."></a>
 # Code Review
-O Code Review foi feito normalmente com todas as duplas de pareamento da Sprint 5, onde cada uma apresentou as modificações realizadas no código. Ao mesmo tempo que a dupla apresentava as features adicionadas, o Product Owner avaliava a situação de cada estória ou task.
 
 <a name="us-review"></a><a name="4."></a>
 # Problemas e soluções encontrados durante a sprint
