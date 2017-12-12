@@ -106,7 +106,7 @@ Foi perceptível o aumento de entregas com pendências com a proximidade do fim 
 
 ### Nível de motivação
 
-https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-02-23-27.png
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-02-23-27.png)
 
 **Análise:** Motivação do grupo diminui bastante. Possível relação com o baixo rendimento do trabalho.
 
