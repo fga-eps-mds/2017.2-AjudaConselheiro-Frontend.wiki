@@ -36,9 +36,17 @@ A divisão do pareamento continua sendo feita com base no quadro de conhecimento
 * Pareamento: Gabriel Viana, Gustavo Carvalho
 * Pontuação: 8
 
-#### Task: Trocar a utilização da classe http para o módulo common/http
 #### Task: Utilizar a API do IBGE para a seleção de estado e município na criação de conselho
-#### Task: Atualizar a paleta de cores da aplicação
-#### Task: Refatorar o componente carrousel
+* Responsáveis: Gabriel Ziegler e Thiago Ferreira
 #### Task: Criar tipos de perfil para os usuários
+* Responsáveis: Matheus Oliveira e Iolane Andrade
 #### Task: Realizar a associação do perfil ao usuário
+* Responsáveis: Matheus Oliveira e Iolane Andrade
+#### Task: Atualizar as informações de contato na homepage
+* Responsáveis: Caio Azevedo e Amanda Pires
+#### Task: Atualizar a paleta de cores da aplicação
+* Responsáveis: Aberto
+#### Task: Refatorar o componente carrousel
+* Responsáveis: Aberto
+#### Task: Trocar a utilização da classe http para o módulo common/http
+* Responsáveis: Aberto
