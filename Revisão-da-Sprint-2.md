@@ -169,3 +169,21 @@ Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores pr
 **Ação a ser tomada:** Sugerir evento para “descontrair”; reduzir a pontuação de US para a próxima Sprint.
 
 
+## EVM
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-ValorAgregado.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-ValorAgregado.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Desempenho.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Desempenho.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Variacao.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Variacao.png)
+
+
+

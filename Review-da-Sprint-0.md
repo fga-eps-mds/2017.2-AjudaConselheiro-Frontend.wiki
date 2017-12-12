@@ -113,3 +113,22 @@ As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferr
 
 ![Quadro de Conhecimento](https://i.imgur.com/5D762Jz.png)
 ![Legenda Quadro de Conhecimentos](https://i.imgur.com/5S0s6G9.png)
+
+
+
+## EVM
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-ValorAgregado.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-ValorAgregado.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-Desempenho.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-Desempenho.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-Variacao.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-Variacao.png)
+

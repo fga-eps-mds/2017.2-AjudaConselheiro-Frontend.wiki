@@ -106,3 +106,21 @@ O gráfico abaixo é encontrado o velocity da equipe. A barra azul representa os
 ![](https://i.imgur.com/ungPpBQ.png)
 
 **Análise**: Cada vez mais a motivação diminui, devido aos conflitos de entregas com outras matérias ou pelo próprio projeto.
+
+
+## EVM
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-ValorAgregado.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-ValorAgregado.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Desempenho.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Desempenho.png)
+
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Variacao.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Variacao.png)
+
