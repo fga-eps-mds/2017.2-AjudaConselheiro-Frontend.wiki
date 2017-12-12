@@ -82,41 +82,31 @@ Foi perceptível o aumento de entregas com pendências com a proximidade do fim 
 ## Visão geral
 
 ## Burndown
-
-**Análise:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-01-08-51.png)
+**Análise:** Todas as histórias foram propostas para a sprint só foram entregues no final do prazo , e mesmo assim apresentando algumas pendências que tiveram que ser concertadas com o passar da data estipulada.
 	
-**Ação a ser tomada:** 
+**Ação a ser tomada:** Melhorar gerenciamento do tempo.
 
 ## Velocity
-
-**Análise:** 
-
-**Ação a ser tomada:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-01-09-26.png)
+**Análise:** Todos os pontos propostos foram alcançados.
 
 ## Quadro de presença nos Dailys
 
-**Observações:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-01-49-49.png)
 
-**Análise:** 
-	
-**Ação a ser tomada:** 
+**Análise:** Dailys nas sextam apresentam alto número de evasão.
 
 ## Coleta de métricas
-### Casos de testes
-
-![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-29-21-51-05.png)
-
-**Análise:** Houve o aumento da cobertura de teste, atingindo a meta de 90% estipulado pela equipe.
-
 ### Alinhamento de conhecimento
 
-![](https://conselhotcu.files.wordpress.com/2017/11/captura-de-tela-de-2017-11-29-22-02-50.png)
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-02-06-59.png)
 
 **Análise:** Observou-se um maior nivelamento entre os componentes do grupo, observando um maior domínio na área de teste.
 
 ### Nível de motivação
 
+https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-12-02-23-27.png
 
-**Análise:** 
+**Análise:** Motivação do grupo diminui bastante. Possível relação com o baixo rendimento do trabalho.
 
-**Ação a ser tomada:** 
