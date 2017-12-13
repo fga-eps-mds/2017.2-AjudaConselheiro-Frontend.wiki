@@ -42,8 +42,24 @@ Logo:
 <p align="justify">Variações de Custo(CV) é o valor que diverge, seja débito ou excedente, do orçamento planejado em um determinado ponto do projeto como a diferença entre o valor agregado e o custo real. Já a Variação de Prazo(SV) Indica se o projeto está adiantado ou atrasado em relação ao tempo estimado para a realização do projeto em um determinado momento.<br>
 As Variações de Custo(CV) e a Variação de Prazo(SV) apresentarão valores iguais em todas as sprints pois são baseadas nos valores de Custo Real e Valor Planejado, respectivamente. 	Logo temos:</p>
 
-<p> <b> CV = EV - AC </b> <br>
+<p> <b> CV = EV - AC </b> 
 <b> SV = EV - PV </b> <br> </p>
+
+<p align="justify">A análise dos resultados de variação de custo é feita a partir da tabela abaixo:</p>
+
+Resultado|Interpretação do Resultado
+-----|------
+VC > 0|Custo mais baixo que o planejado|
+VC < 0|Custo mais alto que o planejado|
+VC = 0|Custo conforme planejado|
+
+<p align="justify">A análise dos resultados de variação de prazo é feita a partir da tabela abaixo:</p>
+
+Resultado|Interpretação do Resultado
+-----|------
+VPr > 0|Adiantado|
+VPr < 0|Atrasado|
+VPr = 0|No prazo|
 
 ## Índice de Desempenho de Custo (CPI) e Índice de Desempenho de Prazo (SPI)
  
@@ -53,6 +69,21 @@ Assim como as variações, os índices refletem as mesmas características, onde
 <p><b> CPI = EV / AC </b> <br>
 <b> SPI = EV / PV </b> </p>
 
+<p align="justify">A análise dos resultados de desempenho de custos é feita a partir da tabela abaixo:</p>
+
+Resultado|Interpretação do Resultado
+-----|------
+IDC > 1|Custo mais baixo que o planejado|
+IDC < 1|Custo mais alto que o planejado|
+IDC = 1|Custo conforme planejado|
+
+<p align="justify">A análise dos resultados de desempenho de prazo é feita a partir da tabela abaixo:</p>
+
+Resultado|Interpretação do Resultado
+-----|------
+IDP > 1|Adiantado|
+IDP < 1|Atrasado|
+IDP = 1|No prazo|
 
 ## Tabela EVM
 

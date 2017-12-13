@@ -55,3 +55,4 @@ Stefania| :white_check_mark:
 |**TS#152**| Validar campos agendamento.| -- | Thiago/ Filipe Dias | dívida 
 |**TS#144**| DEPLOY| -- | Matheus/Gabriel  | dívida
 |**TS#163**| Ajustar o salvamento de checklists para preencher depois. | -- | Matheus/ João | nova
+|**TS#165**| Corrigir testes da profile component | -- | Matheus/ João | nova
