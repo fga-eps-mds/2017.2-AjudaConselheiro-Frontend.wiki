@@ -52,6 +52,11 @@
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-9)
   - [Review da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Review-da-Sprint-9)
   - [Retrospectiva da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Retrospectiva-da-Sprint-9)
+
+
+* [Apresentação R2](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Apresenta%C3%A7%C3%A3o-R2)
+* [Postmortem](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Postmortem-R2)
+
 ***
 
 ### Release 01
