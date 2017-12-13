@@ -8,7 +8,7 @@
 
 <a name="resumo"></a><a name="1."></a>
 # Resumo
-![](https://imgur.com/63dnJx9.png)
+![](https://imgur.com/HsU4pHv.png)
 
 <a name="code"></a><a name="1."></a>
 # Code Review
@@ -122,7 +122,7 @@ Na imagem abaixo temos o Burndown da sprint 9 onde a linha verde representa os p
 
 Link da imagem: https://imgur.com/XiKB1E0
 
-**Análise:** 
+**Análise:** Ao observar o gráfico percebe-se que as estórias não foram entregues em nenhum momento da Sprint, alguns tiveram dificuldades em encontrar uma maneira de enviar o que era proposto na estoría para a nuvem cívica, outros membros tiveram problemas pessoais, e grande parte do time estavam fazendo provas finais de outras matérias.
 
 ## Velocity
 No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela temos os pontos entregues, na barra azul temos os pontos que não foram entregues e em verde os pontos planejados, já a linha amarela representa o velocity, que é a média de pontos que a equipe está conseguindo entregar.
@@ -132,14 +132,17 @@ No gráfico abaixo é possível abstrair o velocity da equipe. Na barra amarela 
 
 Link da imagem: https://imgur.com/1ylDi8H
 
-**Análise: ** 
+**Análise: **  Ao analisarmos o gráfico é possível observar que houve uma queda brusca na entrega de funcionalidades na Sprint.
+
+O velocity foi bem abaixo do esperado para o final da Sprint 9.
+
 
 ## Quadro de presença nos Dailys
-![]()
+![](https://imgur.com/ZNRbFae.png)
 
 **Observações:** Domingo (15/10) não teve Daily. Sábado (21/10) é o dia em que é realizada a troca de Sprints.
 
-**Análise:** 
+**Análise:** Conforme notado, a participação do daily ficou um pouco comprometida pelo fim do semestre. Entretanto, sempre que possivel pelo menos um membro da dupla estava presente durante o evento, e informava a equipe o que estava sendo desenvolvido e avisava a sua dupla o que havia acontecido.
 
 ## Coleta de métricas
 
@@ -148,19 +151,22 @@ Link da imagem: https://imgur.com/1ylDi8H
 
 ![](https://imgur.com/Jdz4A7E.png)
 
+A cobertura de teste aumentou, passando do esperado no documento de qualidade (93%), porem um ainda merece atenção, sendo esse login, que se encontra abaixo do esperado de cobertura de teste. 
 
 ### Complexidade
 ![](https://imgur.com/vRMi2Oh.png)
 
+A classe com a maior complexidade até o momento é a de Deletar um conselho, que apresenta dois conteúdos duplicados e uma função com muitos parâmetros. As demais classes estão no padrão proposto no documento.
 
 ### Alinhamento de conhecimento
 ![](https://imgur.com/IyeBmtJ.png)
 
+Pelo quadro, nota-se que a equipe obteve um certo nivelamento no tocante ao conhecimento das tecnologias utilizadas durante o projeto.
 
 ### Nível de motivação
 ![](https://imgur.com/grle2DR.png)
 
-
+A motivação da equipe anda um pouco abalada devido ao cansaço do fim de semestre.
 
 ## EVM
 
