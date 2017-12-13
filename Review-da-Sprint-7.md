@@ -87,28 +87,29 @@ Após a avalização das US pelo Product Owner (PO), é perguntado o que o PO pe
 <a name="sm"></a><a name="7."></a>
 # Análise do SM
 Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das métricas para essa sprint.
+Levando em conta todos os aspectos da Sprint, fora observado que o time não conseguiu entregar a estória devido a problemas pessoais. Tais como: disciplinas além de MDS, falta de tempo, etc. Com isso, pode-se deixar como observação para o próximo SM e PO analisarem a agenda de cada integrante do time Scrum na próxima sprint para evitar estórias não entregues.
 
 ## Visão geral
 
 ## Burndown
 
-**Análise:** 
-	
-**Ação a ser tomada:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-13-20-48-01.png)
+
+**Análise:** Somente uma das histórias planejadas foram entregues. 
 
 ## Velocity
 
-**Análise:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-13-20-48-50.png)
 
-**Ação a ser tomada:** 
+**Análise:** Observa-se um grande aumento do gráfico correspondente ao débito(amarelo) devido a falta da entrega de trabalho na SP7.
 
 ## Quadro de presença nos Dailys
 
-**Observações:** 
+![](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-2017-12-13-acc80s-20-34-33.png?w=840)
 
-**Análise:** 
+**Análise:** Grande abstinência de membros na reunião de sexta-feira sem alguma razão/motivo concreto. 
 	
-**Ação a ser tomada:** 
+**Ação a ser tomada:** Advertência verbal no codereview.
 
 ## Coleta de métricas
 ### Casos de testes
@@ -124,11 +125,11 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 **Análise:** Observou-se um maior nivelamento entre os componentes do grupo, observando um maior domínio na área de teste.
 
 ### Nível de motivação
+![Quadro com médias de motivação](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-13-21-09-41.png)
 
+![Relação motivação/pontos entregues.](https://conselhotcu.files.wordpress.com/2017/12/captura-de-tela-de-2017-12-13-21-09-51.png)
 
-**Análise:** 
-
-**Ação a ser tomada:** 
+**Análise:** Equipe encontra-se bastante desmotivada, inclusive alguns elementos no começo da semana e continuando do mesmo estado até o final. 
 
 ## EVM
 
