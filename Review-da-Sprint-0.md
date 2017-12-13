@@ -118,6 +118,10 @@ As métricas coletadas pela ferramenta CodeBeat não foram coletadas pois a ferr
 
 ## EVM
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-TabelaEVM.png">
+
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-TabelaEVM.png)
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint0-ValorAgregado.png)

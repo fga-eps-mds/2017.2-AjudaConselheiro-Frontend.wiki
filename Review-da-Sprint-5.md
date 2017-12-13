@@ -142,6 +142,11 @@ O gráfico abaixo é encontrado o velocity da equipe. A barra azul representa os
 
 ## EVM
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-TabelaEVM.png">
+	
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-TabelaEVM.png)
+
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-ValorAgregado.png)
