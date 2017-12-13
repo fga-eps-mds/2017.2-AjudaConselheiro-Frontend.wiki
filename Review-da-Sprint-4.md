@@ -8,7 +8,7 @@
 
 <a name="resumo"></a><a name="1."></a>
 # Resumo
-![](https://imgur.com/U5NPUPx.png)
+![](https://imgur.com/1qXoIms.png)
 
 <a name="code"></a><a name="1."></a>
 # Code Review
