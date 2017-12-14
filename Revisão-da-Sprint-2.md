@@ -171,19 +171,28 @@ Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores pr
 
 ## EVM
 
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 1.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-TabelaEVM.png">
 	
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-TabelaEVM.png)
 
+De acordo com a tabela, o custo planejado e o real, que são equivalentes, é de R$ 3190,16 já o valor agregado corresponde a R$ 1595,08 pois apenas 50% dos pontos planejado foram entregues. Tal projeção é claramente refletida no grafico abaixo (Valor Planejado vs. Custo Real vs. Valor Agregado - Sprint 1).
+Apesar de não ter completa do que foi planejado, é possivel perceber que houve uma estabilização nas entregas e que pode haver melhoria das entregas nas sprints seguintes.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-ValorAgregado.png)
+
+Na tabela abaixo temos o gráfico de Índice de Desempenho de Custo vs. Índice de Desempenho de Prazo onde o desempenho é de 0.5 que indica que em relação ao prazo o projeto está atrasado e o custo será mais alto que o planejado.
 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Desempenho.png)
 
+
+O gráfico abaixo, Variação de custo vs. Variação de prazo - Sprint 2, reforça o dado abstraído do gráfico anterior onde indica que em relação ao prazo o projeto está atrasado e o custo será mais alto que o planejado.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-Variacao.png">
 
