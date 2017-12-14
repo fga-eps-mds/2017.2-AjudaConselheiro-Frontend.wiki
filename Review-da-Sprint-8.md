@@ -133,20 +133,25 @@ Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das m�
 
 
 ## EVM
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 5. 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-TabelaEVM.png">
 	
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-TabelaEVM.png)
 
+Na Sprint 8 temos um custo planejado de R$3,190.16, o mesmo para o custo real. O valor agregado foi de R$0.00, ou seja, nenhum ponto planejado para a sprint foi concluído. Abaixo podemos ver o gráfico de Valor Planejado vs Custo Real vs Valor Agregado da Sprint 8, onde o valor agregado continuou o mesmo da sprint passada.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-ValorAgregado.png)
 
+Como podemos ver no gráfico de Índice de Desempenho de Custo vs Índice de Desempenho de Prazo abaixo, temos ambos os valores em R$0.00. O que indica que o custo foi mais alto que o planejado e temos um atraso para com o prazo.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-Desempenho.png)
 
+Por fim, no gráfico de Variação de Custo vs Variação de Prazo da Sprint 8 vemos que ambos alcançaram o pior valor até então, chegando a -R$3,190.16. Reforçando o atraso da entrega e o custo acima do planejado.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint8-Variacao.png">
 
