@@ -171,7 +171,7 @@ Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores pr
 
 ## EVM
 
-Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 1.
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 2.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-TabelaEVM.png">
 	
