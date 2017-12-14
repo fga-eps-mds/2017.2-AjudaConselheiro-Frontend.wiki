@@ -109,21 +109,25 @@ O gráfico abaixo é encontrado o velocity da equipe. A barra azul representa os
 
 
 ## EVM
-
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 5. 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-TabelaEVM.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-TabelaEVM.png)
 
+Assim como a Sprint 5, na Sprint 6 o custo real chegou à igualdade com o custo planejado: R$3,190.16. A equipe conseguiu, novamente, entregar todos os pontos planejados para a sprint. Isto fez com que o aumento do valor agregado acumulado continuasse constante, como pode-se observar no gráfico a seguir.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-ValorAgregado.png)
 
+Como todos os pontos foram entregues, os índices de Desempenho de Custo e de Prazo continuaram com valor 1. O que entende-se como que o custo está conforme o planejado e que está no prazo.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Desempenho.png)
 
+E, como esperado, as variações do custo e do prazo continuaram em 0, reforçando que o prazo está como planejado, assim como o custo. O gráfico de Variação de Custo vs Variação de Prazo da Sprint 6 pode ser visto abaixo.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint6-Variacao.png">
 
