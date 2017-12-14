@@ -132,20 +132,25 @@ Levando em conta todos os aspectos da Sprint, fora observado que o time não con
 **Análise:** Equipe encontra-se bastante desmotivada, inclusive alguns elementos no começo da semana e continuando do mesmo estado até o final. 
 
 ## EVM
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 7. 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-TabelaEVM.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-TabelaEVM.png)
 
+Como percebe-se na tabela acima, o valor planejado e o custo real é de R$3,190.16. Já o valor agregado da sprint é de R$1,134.28, pois 35,55% dos pontos planejados foram entregues. No gráfico abaixo podemos ver o Valor Planejado vs Custo Real vs Valor Agregado da Sprint 7.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-ValorAgregado.png)
 
+Nos índices de desempenho de custo e desempenho de prazo temos o valor de 0.36, o que remete ao custo mais alto que o planejado e que estamos atrasados em relação ao prazo. Abaixo temos a tabela de Índice de Desempenho de Custo vs Índice de Desempenho de Prazo da Sprint 7.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-Desempenho.png)
 
+E, confirmando os dados anteriores, temos abaixo o gráfico de Variação de custo vs Variação de Prazo da Sprint 7, onde ambos ficaram em -R$2,055.88. O que implica no custo mais alto que o planejado e atraso no prazo.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint7-Variacao.png">
 
