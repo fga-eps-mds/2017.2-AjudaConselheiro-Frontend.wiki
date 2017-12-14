@@ -147,6 +147,10 @@ Abaixo estão as atualizações dos quadros de conhecimento durante a sprint 3.
 <p align="justify"> Ao analisarmos os quadros é possível notar que o conhecimento em relação a testes continua sendo uma preocupação, pois afeta as entregas por falta de cobertura  aceitável. <br>
 A média de conhecimentos continua semelhante ao da sprint 2 e o dojo de testes continua sendo uma sugestão para a próxima sprint. </p>
 
+### Quadro de Sentimentos 
+
+O quadro de sentimentos não foi coletado durante a sprint 3 pois houve pouca aderência e os dados eram insuficientes para realizar uma análise confiável.
+
 ## EVM
 
 Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 3.
