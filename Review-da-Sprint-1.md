@@ -97,20 +97,29 @@ Alguns critérios de aceitação se mostraram ambíguos, o que deixou interpreta
 
 ## EVM
 
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 1.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-TabelaEVM.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-TabelaEVM.png)
+
+De acordo com a tabela, o custo planejado e o real, que são equivalentes, é de R$ 3190,16 já o valor agregado corresponde a R$ 1760,09 pois apenas 55.17% dos pontos planejado foram entregues. Tal projeção é claramente refletida no grafico abaixo (Valor Planejado vs. Custo Real vs. Valor Agregado - Sprint 1).
+Apesar de não ter completa do que foi planejado, é possivel perceber que houve uma grande melhora em relação a sprint anterior.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-ValorAgregado.png)
 
 
+Na tabela abaixo temos o gráfico de Índice de Desempenho de Custo vs. Índice de Desempenho de Prazo onde o desempenho é de 0.551 que indica que em relação ao prazo o projeto está atrasado e o custo será mais alto que o planejado.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-Desempenho.png)
 
 
+
+O gráfico abaixo, Variação de custo vs. Variação de prazo - Sprint 1, reforça o dado abstraído do gráfico anterior onde indica que em relação ao prazo o projeto está atrasado e o custo será mais alto que o planejado.
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-Variacao.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint1-Variacao.png)
