@@ -97,9 +97,10 @@ Após a avaliação das US pelo Product Owner (PO), é perguntado o que o PO pen
 Nesta seção, estão as avaliações feitas pelo Scrum Master e a coleta das métricas para essa sprint.
 
 ## Visão geral
-Nessa Sprint 2, existiam algumas US que já haviam sido desenvolvidas na Sprint 1 mas não atenderam à definição de “Done”. Logo, elas foram adicionadas nessa Sprint para que fossem terminadas, totalizando 26 pontos (US#46 e US#47). Porém, no final da Sprint, apenas uma delas foi entregue (US#47).
+Nessa Sprint 2, dos 78 pontos planejados, 26 pontos (US#46 e US#47) eram débitos da Sprint 1, ou seja, as US foram executadas mas não foram consideradas como "feitas". Desses 26 pontos de débito, foram entregues 13 pontos da US#47. A US#46 e seus 13 pontos continuam como débito.
 
-Foram entregues 39 pontos dos 78 pontos que foram planejados, onde 26 desses pontos eram pendências da Sprint anterior.
+Ao final da sprint, foram entregues no total 39 pontos (US#57, US#47 e US#58), sendo que desses 39 pontos, 13 pontos eram débito.
+
 Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores problemas em sua execução. As US não possuíam dependências que impedissem o andamento e desenvolvimento do projeto.
 
 É possível notar que quando uma US é enviada para o quadro “Testing” no ZenHub, ela fica na seção por muito tempo. Isso, juntamente com as dificuldades citadas por cada uma das duplas, indica novamente a necessidade de melhorar o conhecimento nos testes da plataforma. Várias US não estão sendo entregues por não passarem no requisito de testes.
@@ -118,9 +119,9 @@ Em geral, o Time Scrum considerou a Sprint 2 como bem planejada e sem maiores pr
 
 [Clique aqui para acessar a imagem do Velocity](https://imgur.com/zzHGv5r.png)
 
-**Análise:** O velocity da Sprint 2 aumentou em relação aos outros das Sprints passadas. Como a Sprint 0 teve um velocity muito baixo, os demais seguem prejudicados. Se considerar apenas as últimas duas Sprints, o velocity é mais estável e consegue indicar, provavelmente, o desempenho de produção do Time Scrum.
+**Análise:** O velocity da Sprint 2 aumentou em relação aos outros das Sprints passadas. Como a Sprint 0 teve um velocity muito baixo, os demais seguem prejudicados. Se considerar apenas as últimas duas Sprints, o velocity é mais estável e consegue indicar o desempenho atual de produção do Time Scrum.
 
-**Ação a ser tomada:** O velocity está, provavelmente, bem. Uma ação que poderia melhorar o indicador seria melhorar o conhecimento de testes, já que a Sprint 2 possui US que não foram entregues por testes.
+**Ação a ser tomada:** O velocity está progredindo. Uma ação que poderia melhorar o indicador seria melhorar o conhecimento de testes, já que a Sprint 2 possui US que não foram entregues por testes.
 
 ## Quadro de presença nos Dailys
 ![](https://imgur.com/q53RYHe.png)
