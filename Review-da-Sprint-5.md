@@ -141,21 +141,25 @@ O gráfico abaixo é encontrado o velocity da equipe. A barra azul representa os
 
 
 ## EVM
-
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 5.
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-TabelaEVM.png">
-	
+
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-TabelaEVM.png)
 
+Na Sprint 5 temos um custo planejado de R$3,190.16 e um custo real de R$3,190.16. Temos, então, a entrega de 100% dos pontos planejados, sendo a maior agregação de valor até então. Esses dados podem ser conferidos na tabela abaixo.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-ValorAgregado.png)
 
 
+Na tabela abaixo temos o gráfico de Índice de Desempenho de Custo vs. Índice de Desempenho de Prazo onde o desempenho na sprint 5 é de 1.00, o que significa que o custo está conforme o planejado e estamos no prazo correto.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-Desempenho.png)
 
+Já na Variação de Custos vs Variação de Prazo da Sprint 5 temos , reforçando o que foi dito no gráfico anterior, os indicativos de que o custo está conforme o planejado e dentro do prazo, pois seu valor é igual a 0.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint5-Variacao.png">
 
