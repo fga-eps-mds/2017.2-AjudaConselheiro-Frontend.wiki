@@ -2,6 +2,7 @@
 
 * [Backlog](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Backlog)
 * [EVM](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/EVM)
+* [PostMortem MDS](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Postmortem-R2---MDS)
 
 * Sprint 0
   - [Planejamento da Sprint](https://github.com/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/wiki/Planejamento-da-Sprint-0)
