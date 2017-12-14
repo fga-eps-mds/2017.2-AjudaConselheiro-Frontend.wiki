@@ -42,7 +42,7 @@ Logo:
 <p align="justify">Variações de Custo(CV) é o valor que diverge, seja débito ou excedente, do orçamento planejado em um determinado ponto do projeto como a diferença entre o valor agregado e o custo real. Já a Variação de Prazo(SV) Indica se o projeto está adiantado ou atrasado em relação ao tempo estimado para a realização do projeto em um determinado momento.<br>
 As Variações de Custo(CV) e a Variação de Prazo(SV) apresentarão valores iguais em todas as sprints pois são baseadas nos valores de Custo Real e Valor Planejado, respectivamente. 	Logo temos:</p>
 
-<p> <b> CV = EV - AC </b> 
+<p> <b> CV = EV - AC </b> <br>
 <b> SV = EV - PV </b> <br> </p>
 
 <p align="justify">A análise dos resultados de variação de custo é feita a partir da tabela abaixo:</p>
