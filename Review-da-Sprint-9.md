@@ -169,20 +169,25 @@ Pelo quadro, nota-se que a equipe obteve um certo nivelamento no tocante ao conh
 A motivação da equipe anda um pouco abalada devido ao cansaço do fim de semestre.
 
 ## EVM
+Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da sprint 5. 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-TabelaEVM.png">
 	
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-TabelaEVM.png)
 
+Na Sprint 9 temos um valor agregado de R$0.00, o que significa que nenhum ponto foi concluído para alcançar o custo planejado, de R$3,190.16. A seguir podemos ver o gráfico de Valor Planejado vs Custo Real vs Valor Agregado até a Sprint 9.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-ValorAgregado.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-ValorAgregado.png)
 
+Como podemos observar no gráfico abaixo (Índice de Desempenho de Custo e Índice de Desemprenho de Prazo), ambos ficaram em R$0.00. O que remete ao atraso e ao custo maior do que o planejado.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-Desempenho.png">
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-Desempenho.png)
 
+E, mais uma vez confirmando o atraso e o custo maior que o planejado, temos o gráfico de Variação de Custo e Variação de Prazo da Sprint 9. O valor de ambos está abaixo de 0, mais especificamente -R$3,190.16.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint9-Variacao.png">
 
