@@ -177,7 +177,7 @@ Nas tabelas abaixo estão os dados referentes ao gerenciamento de custos da spri
 	
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-TabelaEVM.png)
 
-De acordo com a tabela, o custo planejado e o real, que são equivalentes, é de R$ 3190,16 já o valor agregado corresponde a R$ 1595,08 pois apenas 50% dos pontos planejado foram entregues. Tal projeção é claramente refletida no grafico abaixo (Valor Planejado vs. Custo Real vs. Valor Agregado - Sprint 1).
+De acordo com a tabela, o custo planejado e o real, que são equivalentes, é de R$ 3190,16 já o valor agregado corresponde a R$ 1595,08 pois apenas 50% dos pontos planejado foram entregues. Tal projeção é claramente refletida no grafico abaixo (Valor Planejado vs. Custo Real vs. Valor Agregado - Sprint 2).
 Apesar de não ter completa do que foi planejado, é possivel perceber que houve uma estabilização nas entregas e que pode haver melhoria das entregas nas sprints seguintes.
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-AjudaConselheiro-Frontend/imgs/Sprint2-ValorAgregado.png">
